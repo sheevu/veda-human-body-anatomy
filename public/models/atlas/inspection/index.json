@@ -1,0 +1,1879 @@
+{
+  "source": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "license": "CC-BY-SA-4.0",
+  "parts": {
+    "vessels-c24510514197": {
+      "triangles": 1544,
+      "bytes": 38168,
+      "sha256": "48bea0e4be26339400e8fd7be7d520a043fe9a44f4f13169e8ee400dc6a7f926",
+      "sourceTriangles": 1544,
+      "sourceName": "Anterior papillary muscle of right ventricle",
+      "url": "/models/atlas/enhanced/parts/vessels-c24510514197.glb",
+      "materialSlots": 1
+    },
+    "vessels-435000f5a616": {
+      "triangles": 2546,
+      "bytes": 62220,
+      "sha256": "fa6e3124f0c791be2712ea801d9cafa262a90f41bc5f6a004227b40e0df919a6",
+      "sourceTriangles": 2546,
+      "sourceName": "Anterior semilunar leaflet of pulmonary valve",
+      "url": "/models/atlas/enhanced/parts/vessels-435000f5a616.glb",
+      "materialSlots": 1
+    },
+    "vessels-302baa155f7b": {
+      "triangles": 9852,
+      "bytes": 237184,
+      "sha256": "32dbf3efc7dec513d53a6ba8ae33b3896b3460da70e55b43f2eec827d4a67220",
+      "sourceTriangles": 9852,
+      "sourceName": "Inferior leaflet of right atrioventricular valve",
+      "url": "/models/atlas/enhanced/parts/vessels-302baa155f7b.glb",
+      "materialSlots": 1
+    },
+    "vessels-f574f6fefc99": {
+      "triangles": 1560,
+      "bytes": 38552,
+      "sha256": "771481aa532ed0153e85268ccb99df1486acf6fe9dc3be6d5800c9a1bbd86760",
+      "sourceTriangles": 1560,
+      "sourceName": "Inferior papillary muscle of left ventricle",
+      "url": "/models/atlas/enhanced/parts/vessels-f574f6fefc99.glb",
+      "materialSlots": 1
+    },
+    "vessels-5cca0690446c": {
+      "triangles": 1090,
+      "bytes": 27268,
+      "sha256": "a65d686bd7da18f7b44b6b98d1ab60ae87fb5d1ce291251a3b605b56e87b5223",
+      "sourceTriangles": 1090,
+      "sourceName": "Inferior papillary muscle of right ventricle",
+      "url": "/models/atlas/enhanced/parts/vessels-5cca0690446c.glb",
+      "materialSlots": 1
+    },
+    "vessels-8e79b7834756": {
+      "triangles": 5105,
+      "bytes": 124948,
+      "sha256": "edeeb1114d6ae411db9f40d800033eaa62e0d210ab610d94090a1aa8f83cde3f",
+      "sourceTriangles": 5105,
+      "sourceName": "Left atrium",
+      "url": "/models/atlas/enhanced/parts/vessels-8e79b7834756.glb",
+      "materialSlots": 1
+    },
+    "vessels-4a7aec4856f4": {
+      "triangles": 914,
+      "bytes": 23052,
+      "sha256": "25f3d3236b7685c6cc0c8ab4720afa292bdaa30f3be570bfdc457fddda338a1c",
+      "sourceTriangles": 914,
+      "sourceName": "Left coronary leaflet",
+      "url": "/models/atlas/enhanced/parts/vessels-4a7aec4856f4.glb",
+      "materialSlots": 1
+    },
+    "vessels-aeea3d5c8d70": {
+      "triangles": 1992,
+      "bytes": 48924,
+      "sha256": "4ccded1a80ff38d67a82c001b6df53482a37aa32ec1a4f94e215288167104e48",
+      "sourceTriangles": 1992,
+      "sourceName": "Left semilunar leaflet of pulmonary valve",
+      "url": "/models/atlas/enhanced/parts/vessels-aeea3d5c8d70.glb",
+      "materialSlots": 1
+    },
+    "vessels-44ed1ae3f45a": {
+      "triangles": 5532,
+      "bytes": 136000,
+      "sha256": "e42e3a93fb1384d64c1b102c2b5e248a1d27fa74049d4848bab420c5f0a350bb",
+      "sourceTriangles": 5532,
+      "sourceName": "Left ventricle",
+      "url": "/models/atlas/enhanced/parts/vessels-44ed1ae3f45a.glb",
+      "materialSlots": 1
+    },
+    "vessels-934cc9334585": {
+      "triangles": 316,
+      "bytes": 8696,
+      "sha256": "57d16d47bd4095e64a7c9dd9c4bed16ad53b5fe61e151388f5f0eb07baa8fee5",
+      "sourceTriangles": 316,
+      "sourceName": "Non-coronary leaflet",
+      "url": "/models/atlas/enhanced/parts/vessels-934cc9334585.glb",
+      "materialSlots": 1
+    },
+    "vessels-845a3c620be8": {
+      "triangles": 7640,
+      "bytes": 183900,
+      "sha256": "1e83fe4df4a77eef28274468b0ab697ad5fbe1db514de85a5240b350eda75077",
+      "sourceTriangles": 7640,
+      "sourceName": "Posterior leaflet of left atrioventricular valve",
+      "url": "/models/atlas/enhanced/parts/vessels-845a3c620be8.glb",
+      "materialSlots": 1
+    },
+    "vessels-cd7e10b1cd7e": {
+      "triangles": 230,
+      "bytes": 7136,
+      "sha256": "e37cf6599b9104626b77f54e2a10f2c13ae4194bf50dc528d90f60eb189155ff",
+      "sourceTriangles": 230,
+      "sourceName": "Pulmonary trunk",
+      "url": "/models/atlas/enhanced/parts/vessels-cd7e10b1cd7e.glb",
+      "materialSlots": 1
+    },
+    "vessels-dd9470a0f74c": {
+      "triangles": 5641,
+      "bytes": 137836,
+      "sha256": "981bd2aca77f14d24d87cbeece89edbb1807a674bcca8820cb6837f0f5751c1d",
+      "sourceTriangles": 5641,
+      "sourceName": "Right atrium",
+      "url": "/models/atlas/enhanced/parts/vessels-dd9470a0f74c.glb",
+      "materialSlots": 1
+    },
+    "vessels-04670077be8b": {
+      "triangles": 918,
+      "bytes": 23144,
+      "sha256": "63fcfab7a84e8df37992bf95818b7bd2ddb63a6753ace38535a02e52644cf6d3",
+      "sourceTriangles": 918,
+      "sourceName": "Right coronary leaflet",
+      "url": "/models/atlas/enhanced/parts/vessels-04670077be8b.glb",
+      "materialSlots": 1
+    },
+    "vessels-769e36bd1dd0": {
+      "triangles": 2735,
+      "bytes": 66816,
+      "sha256": "1c61af6cc15234ed7eb0b5242cd608d828c5a39f79c946ac5e4d8ade8d46c7b6",
+      "sourceTriangles": 2735,
+      "sourceName": "Right semilunar leaflet of pulmonary valve",
+      "url": "/models/atlas/enhanced/parts/vessels-769e36bd1dd0.glb",
+      "materialSlots": 1
+    },
+    "vessels-f36d47841d28": {
+      "triangles": 5533,
+      "bytes": 135868,
+      "sha256": "6e075f401200840d6fe767b8d99a38192fe1e9839370a20444a739899baa6724",
+      "sourceTriangles": 5533,
+      "sourceName": "Right ventricle",
+      "url": "/models/atlas/enhanced/parts/vessels-f36d47841d28.glb",
+      "materialSlots": 1
+    },
+    "vessels-d525497ddf95": {
+      "triangles": 9040,
+      "bytes": 217696,
+      "sha256": "80deaecedb049a63f97816d29f67ce259e450ff5ed6cb1d26bbc7317e503cead",
+      "sourceTriangles": 9040,
+      "sourceName": "Septal leaflet of right atrioventricular valve",
+      "url": "/models/atlas/enhanced/parts/vessels-d525497ddf95.glb",
+      "materialSlots": 1
+    },
+    "vessels-37ccdf336f1c": {
+      "triangles": 844,
+      "bytes": 21368,
+      "sha256": "a8eb9e4a22b7b1dc870da9c5c82762ce1ca62b9a9925321c646bfde8cf2ab140",
+      "sourceTriangles": 844,
+      "sourceName": "Septal papillary muscle of right ventricle",
+      "url": "/models/atlas/enhanced/parts/vessels-37ccdf336f1c.glb",
+      "materialSlots": 1
+    },
+    "nervous-4fcb8ab3b44e": {
+      "triangles": 184,
+      "bytes": 6044,
+      "sha256": "1a189abdd2145c7a0f9c2c3bbc16312430db0dfbb46c8fa077203ef5873edc72",
+      "sourceTriangles": 184,
+      "sourceName": " Posterior transverse collateral sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-4fcb8ab3b44e.glb",
+      "materialSlots": 2
+    },
+    "nervous-ecc1f0ee1fba": {
+      "triangles": 184,
+      "bytes": 6048,
+      "sha256": "583fdbc58291a66d5f3a8fc4b027bbd98b742beb957fff1ee39bed1e9e494c05",
+      "sourceTriangles": 184,
+      "sourceName": " Posterior transverse collateral sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-ecc1f0ee1fba.glb",
+      "materialSlots": 2
+    },
+    "nervous-804bb32e9116": {
+      "triangles": 384,
+      "bytes": 10320,
+      "sha256": "7663207e98103b079546600970e583275daca75531f57f95e9b0e13f0ceec3d1",
+      "sourceTriangles": 384,
+      "sourceName": "Amygdaloid body.l",
+      "url": "/models/atlas/enhanced/parts/nervous-804bb32e9116.glb",
+      "materialSlots": 1
+    },
+    "nervous-44208d96f728": {
+      "triangles": 384,
+      "bytes": 10324,
+      "sha256": "65866e341b52769cac52a2ccc460795242957641d0e59c3cb4bb906ab49b5653",
+      "sourceTriangles": 384,
+      "sourceName": "Amygdaloid body.r",
+      "url": "/models/atlas/enhanced/parts/nervous-44208d96f728.glb",
+      "materialSlots": 1
+    },
+    "nervous-4aff7e6d5f1c": {
+      "triangles": 1511,
+      "bytes": 37740,
+      "sha256": "ae35b48fd55b7d294264eb941d5f00b4b8002deee492cdc3912737af07389834",
+      "sourceTriangles": 1511,
+      "sourceName": "Angular gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-4aff7e6d5f1c.glb",
+      "materialSlots": 2
+    },
+    "nervous-6809155cf057": {
+      "triangles": 1511,
+      "bytes": 37740,
+      "sha256": "780ac17467c655f9abefcdd19c3777f302c81dbd51920e251058017c661c8639",
+      "sourceTriangles": 1511,
+      "sourceName": "Angular gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-6809155cf057.glb",
+      "materialSlots": 2
+    },
+    "nervous-c1366c88573d": {
+      "triangles": 808,
+      "bytes": 20508,
+      "sha256": "68c500b4fa4a108b7e3727d935489737bd04e22e04a0f910145a3878b7468bb4",
+      "sourceTriangles": 808,
+      "sourceName": "Anterior commissure",
+      "url": "/models/atlas/enhanced/parts/nervous-c1366c88573d.glb",
+      "materialSlots": 1
+    },
+    "nervous-1466ad6249bc": {
+      "triangles": 364,
+      "bytes": 10176,
+      "sha256": "bad3b9207e024713ac68263aa59c0dfacebfc8861b5faaea7d1aabd684fb3293",
+      "sourceTriangles": 364,
+      "sourceName": "Anterior occipital sulcus*.l",
+      "url": "/models/atlas/enhanced/parts/nervous-1466ad6249bc.glb",
+      "materialSlots": 2
+    },
+    "nervous-47a358a7dcfc": {
+      "triangles": 364,
+      "bytes": 10176,
+      "sha256": "429fe3345bd284e47a50eaabb3aeec4a576b24c9de07b1e09fe92466ad48976e",
+      "sourceTriangles": 364,
+      "sourceName": "Anterior occipital sulcus*.r",
+      "url": "/models/atlas/enhanced/parts/nervous-47a358a7dcfc.glb",
+      "materialSlots": 2
+    },
+    "nervous-ae93df5a6d7d": {
+      "triangles": 6520,
+      "bytes": 157792,
+      "sha256": "f731790563062d8531240f0a3d986381a5aba9250ea27a6015bc1a489d845501",
+      "sourceTriangles": 6520,
+      "sourceName": "Anterior quadrangular lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-ae93df5a6d7d.glb",
+      "materialSlots": 1
+    },
+    "nervous-06c52217670b": {
+      "triangles": 6520,
+      "bytes": 157792,
+      "sha256": "b4e0e3b238b504c32041cf5208acfcb78dcb75ac22c4bbcbe673c2ced4e827f5",
+      "sourceTriangles": 6520,
+      "sourceName": "Anterior quadrangular lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-06c52217670b.glb",
+      "materialSlots": 1
+    },
+    "nervous-50fd4500fc0b": {
+      "triangles": 40,
+      "bytes": 2500,
+      "sha256": "77bbe21529dcfed61ec52656333c8e6afe2a4f3e8f3da8b6e5f569e9c61579f5",
+      "sourceTriangles": 40,
+      "sourceName": "Anterior spinothalamic tract",
+      "url": "/models/atlas/enhanced/parts/nervous-50fd4500fc0b.glb",
+      "materialSlots": 1
+    },
+    "nervous-3fee4c03711a": {
+      "triangles": 508,
+      "bytes": 13296,
+      "sha256": "9bfe4be666d4b15ffbc94bb7703a9f222684a28667548fa9e9c3da4c50a90af9",
+      "sourceTriangles": 508,
+      "sourceName": "Aqueduct of midbrain",
+      "url": "/models/atlas/enhanced/parts/nervous-3fee4c03711a.glb",
+      "materialSlots": 1
+    },
+    "nervous-8fae0d955350": {
+      "triangles": 8902,
+      "bytes": 215032,
+      "sha256": "ea74c918b938dd626f0bfe9b7c8d8c6a4fbc60f072f3d5946f84dbf533bdb547",
+      "sourceTriangles": 8902,
+      "sourceName": "Biventral lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-8fae0d955350.glb",
+      "materialSlots": 1
+    },
+    "nervous-25dca57fb707": {
+      "triangles": 8902,
+      "bytes": 215036,
+      "sha256": "028d5922fe78fb011dd43a568fea0e0c0039f07d8afcf27b5e51968176ba8ebf",
+      "sourceTriangles": 8902,
+      "sourceName": "Biventral lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-25dca57fb707.glb",
+      "materialSlots": 1
+    },
+    "nervous-8a92cf55df71": {
+      "triangles": 872,
+      "bytes": 22344,
+      "sha256": "046eadc496400646285fd85e1f23d0640369b2ea21f577bf79e92f6e6e9b37f9",
+      "sourceTriangles": 872,
+      "sourceName": "Calcarine sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-8a92cf55df71.glb",
+      "materialSlots": 2
+    },
+    "nervous-988f6c84d42a": {
+      "triangles": 872,
+      "bytes": 22348,
+      "sha256": "9942687accae331a06546dc28ad4abfb26810b5b61f7d09c4f8617e43aa42ff1",
+      "sourceTriangles": 872,
+      "sourceName": "Calcarine sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-988f6c84d42a.glb",
+      "materialSlots": 2
+    },
+    "nervous-463aa5365d56": {
+      "triangles": 2570,
+      "bytes": 62792,
+      "sha256": "436d5bd1ea67e18b28d5286b2c4914f296b2d00e0f2a73d938133d0b7bd5a10e",
+      "sourceTriangles": 2570,
+      "sourceName": "Caudate nucleus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-463aa5365d56.glb",
+      "materialSlots": 1
+    },
+    "nervous-5263a49b90e7": {
+      "triangles": 2570,
+      "bytes": 62796,
+      "sha256": "7376646480b012c506b44485e947f09fa7187d69698a749e4287a24cc133d6ce",
+      "sourceTriangles": 2570,
+      "sourceName": "Caudate nucleus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-5263a49b90e7.glb",
+      "materialSlots": 1
+    },
+    "nervous-224cdf799748": {
+      "triangles": 1006,
+      "bytes": 25256,
+      "sha256": "eea33ae8e0e8587c929bea6c4d66a1e2f94f0c2c083aab542e5f4031bb89a26c",
+      "sourceTriangles": 1006,
+      "sourceName": "Central lobule",
+      "url": "/models/atlas/enhanced/parts/nervous-224cdf799748.glb",
+      "materialSlots": 1
+    },
+    "nervous-14fcbd4a4ed7": {
+      "triangles": 1440,
+      "bytes": 36004,
+      "sha256": "bf291db82163d32921801cfd08a3a546c0c6ba8f865d67ce679a53e2a130ec54",
+      "sourceTriangles": 1440,
+      "sourceName": "Central sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-14fcbd4a4ed7.glb",
+      "materialSlots": 2
+    },
+    "nervous-8f94b116337a": {
+      "triangles": 1440,
+      "bytes": 36008,
+      "sha256": "fc72735e0d32d463671655ad1a42d7fcdbfd7f6a224cf0f5520993dcb3593277",
+      "sourceTriangles": 1440,
+      "sourceName": "Central sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-8f94b116337a.glb",
+      "materialSlots": 2
+    },
+    "nervous-03f82ab6aaa6": {
+      "triangles": 298,
+      "bytes": 8636,
+      "sha256": "ff89486a80edad9afe37107d74befb27adc6f2cafa49c53a01d1c165e43ae284",
+      "sourceTriangles": 298,
+      "sourceName": "Cingulate gyrus (Posteroventral part*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-03f82ab6aaa6.glb",
+      "materialSlots": 2
+    },
+    "nervous-00e4c601a44a": {
+      "triangles": 298,
+      "bytes": 8636,
+      "sha256": "2e1f57a20bfc0ca3b74944e0657ccdd3434a9db7766a354e52193123bf887698",
+      "sourceTriangles": 298,
+      "sourceName": "Cingulate gyrus (Posteroventral part*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-00e4c601a44a.glb",
+      "materialSlots": 2
+    },
+    "nervous-8eda4a4793f3": {
+      "triangles": 736,
+      "bytes": 19104,
+      "sha256": "3dae3d83a673f87dbc1a0cbc57ba617135795cb3a02e909c6f59795123adfe57",
+      "sourceTriangles": 736,
+      "sourceName": "Cingulate gyrus and sulcus (Middle anterior part).l",
+      "url": "/models/atlas/enhanced/parts/nervous-8eda4a4793f3.glb",
+      "materialSlots": 2
+    },
+    "nervous-3584a551e8c6": {
+      "triangles": 736,
+      "bytes": 19108,
+      "sha256": "e666fc94c298901918c81334f90c85ea6293b5ca1465d3c5e80041a7916405d7",
+      "sourceTriangles": 736,
+      "sourceName": "Cingulate gyrus and sulcus (Middle anterior part).r",
+      "url": "/models/atlas/enhanced/parts/nervous-3584a551e8c6.glb",
+      "materialSlots": 2
+    },
+    "nervous-1299236ac1e0": {
+      "triangles": 600,
+      "bytes": 15840,
+      "sha256": "a2321c123f3d4d7d84a09d2c6685b0da88109f272f9e2932ee564c541db3572c",
+      "sourceTriangles": 600,
+      "sourceName": "Cingulate gyrus and sulcus (Middle posterior part).l",
+      "url": "/models/atlas/enhanced/parts/nervous-1299236ac1e0.glb",
+      "materialSlots": 2
+    },
+    "nervous-8cc1613adc89": {
+      "triangles": 600,
+      "bytes": 15844,
+      "sha256": "530e693386398608ff9fa01dc5fede63c2c4e86e6b9a3ed7b63c739398be8b66",
+      "sourceTriangles": 600,
+      "sourceName": "Cingulate gyrus and sulcus (Middle posterior part).r",
+      "url": "/models/atlas/enhanced/parts/nervous-8cc1613adc89.glb",
+      "materialSlots": 2
+    },
+    "nervous-fcbf60ac0efb": {
+      "triangles": 410,
+      "bytes": 11276,
+      "sha256": "a9cdb3f6d594b937a16a0efff2380e494c3dbb637b2d6180bef780dd6d71d46c",
+      "sourceTriangles": 410,
+      "sourceName": "Cingulate gyrus and sulcus (Posterior dorsal part).l",
+      "url": "/models/atlas/enhanced/parts/nervous-fcbf60ac0efb.glb",
+      "materialSlots": 2
+    },
+    "nervous-d6fe8bdf1354": {
+      "triangles": 410,
+      "bytes": 11280,
+      "sha256": "7d2ccec711843dafa4f381f330a7045214dc1f7b7b14fd67b604bcf62f1e7189",
+      "sourceTriangles": 410,
+      "sourceName": "Cingulate gyrus and sulcus (Posterior dorsal part).r",
+      "url": "/models/atlas/enhanced/parts/nervous-d6fe8bdf1354.glb",
+      "materialSlots": 2
+    },
+    "nervous-43b390cb12cf": {
+      "triangles": 544,
+      "bytes": 14496,
+      "sha256": "4bc2910f9afe5d623f4ab6e17881ba9677b5c44cd654a912a864c897d73821b3",
+      "sourceTriangles": 544,
+      "sourceName": "Cingulate sulcus (Marginal part*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-43b390cb12cf.glb",
+      "materialSlots": 2
+    },
+    "nervous-58c13431145c": {
+      "triangles": 544,
+      "bytes": 14500,
+      "sha256": "74fe5718ddcb35380f933682b46c8c3e290e25880fb8f2417071f602a8901bde",
+      "sourceTriangles": 544,
+      "sourceName": "Cingulate sulcus (Marginal part*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-58c13431145c.glb",
+      "materialSlots": 2
+    },
+    "nervous-9158d2cf21b8": {
+      "triangles": 798,
+      "bytes": 20592,
+      "sha256": "65ef9bb33825bd4c52eda8f9be4141b7062605ea7a564c97219bb2f8a3b1f767",
+      "sourceTriangles": 798,
+      "sourceName": "Circular sulcus of insula.l",
+      "url": "/models/atlas/enhanced/parts/nervous-9158d2cf21b8.glb",
+      "materialSlots": 2
+    },
+    "nervous-51e3b2951c80": {
+      "triangles": 798,
+      "bytes": 20596,
+      "sha256": "624d3e3131feb138c24b1d8939e4c348a060bc9f53e8ce4cdff29210111b4b51",
+      "sourceTriangles": 798,
+      "sourceName": "Circular sulcus of insula.r",
+      "url": "/models/atlas/enhanced/parts/nervous-51e3b2951c80.glb",
+      "materialSlots": 2
+    },
+    "nervous-c3a0ca649560": {
+      "triangles": 1142,
+      "bytes": 28900,
+      "sha256": "f1bbd5ec56cced1c27174662ca2ce77b01738332e9094e22192fd7236ea13a9c",
+      "sourceTriangles": 1142,
+      "sourceName": "Collateral sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-c3a0ca649560.glb",
+      "materialSlots": 2
+    },
+    "nervous-5d670ee1de40": {
+      "triangles": 1142,
+      "bytes": 28904,
+      "sha256": "d347a8a21fdbe46df81e54a90f91f4443ae2e6d111cff2044ee45916acb8bfa4",
+      "sourceTriangles": 1142,
+      "sourceName": "Collateral sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-5d670ee1de40.glb",
+      "materialSlots": 2
+    },
+    "nervous-c2766c4bca61": {
+      "triangles": 3996,
+      "bytes": 97024,
+      "sha256": "d44f2660ad4a3d8a6ace5909ce32825bb882686641bbbe38e22b1fc517f805b0",
+      "sourceTriangles": 3996,
+      "sourceName": "Corpus callosum",
+      "url": "/models/atlas/enhanced/parts/nervous-c2766c4bca61.glb",
+      "materialSlots": 1
+    },
+    "nervous-281f64aa661a": {
+      "triangles": 2378,
+      "bytes": 58264,
+      "sha256": "53486e6e75399cf5f3d9154c570068c77f7ac57acdd0eac6d5ee06f15fe5b37e",
+      "sourceTriangles": 2378,
+      "sourceName": "Culmen",
+      "url": "/models/atlas/enhanced/parts/nervous-281f64aa661a.glb",
+      "materialSlots": 1
+    },
+    "nervous-6bccc0e696b8": {
+      "triangles": 946,
+      "bytes": 24152,
+      "sha256": "9e0e877d01478da99fb72d50ab0daab4f50e75beeeb84bef17e6215e6dab5670",
+      "sourceTriangles": 946,
+      "sourceName": "Cuneus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-6bccc0e696b8.glb",
+      "materialSlots": 2
+    },
+    "nervous-e6b1e9a53d76": {
+      "triangles": 946,
+      "bytes": 24152,
+      "sha256": "5b5169a02e567ecb7a7aab565d319ba96792503354760902493b606bf18c6bda",
+      "sourceTriangles": 946,
+      "sourceName": "Cuneus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-e6b1e9a53d76.glb",
+      "materialSlots": 2
+    },
+    "nervous-00c4477d1dda": {
+      "triangles": 2125,
+      "bytes": 52180,
+      "sha256": "b16b96ff257314d19c7beacae8985d03071111158e3ed34314d52f6994d67d05",
+      "sourceTriangles": 2125,
+      "sourceName": "Declive",
+      "url": "/models/atlas/enhanced/parts/nervous-00c4477d1dda.glb",
+      "materialSlots": 1
+    },
+    "nervous-2bdb0c4849c9": {
+      "triangles": 812,
+      "bytes": 20648,
+      "sha256": "202f0889a8f0a831d1fb59b43b47b0f57fbfbfd5b5a24bd541aedeede9effd57",
+      "sourceTriangles": 812,
+      "sourceName": "Folium of vermis",
+      "url": "/models/atlas/enhanced/parts/nervous-2bdb0c4849c9.glb",
+      "materialSlots": 1
+    },
+    "nervous-9315eed961ca": {
+      "triangles": 2158,
+      "bytes": 52912,
+      "sha256": "98a68a5dd9147041d1d56f7598b3a1b983163581a2f3788783c89708fbdbbe4f",
+      "sourceTriangles": 2158,
+      "sourceName": "Fornix.l",
+      "url": "/models/atlas/enhanced/parts/nervous-9315eed961ca.glb",
+      "materialSlots": 1
+    },
+    "nervous-748055cd6765": {
+      "triangles": 2158,
+      "bytes": 52916,
+      "sha256": "f1e886a2ec8ac915905650494f75e67dfd1b67e6f35857a0a589ce9342af0988",
+      "sourceTriangles": 2158,
+      "sourceName": "Fornix.r",
+      "url": "/models/atlas/enhanced/parts/nervous-748055cd6765.glb",
+      "materialSlots": 1
+    },
+    "nervous-49172e838b7d": {
+      "triangles": 5276,
+      "bytes": 127740,
+      "sha256": "4a9937b0f88a55bf9adfe533b14544727291aa4afb3ae9c448799ab776cf6512",
+      "sourceTriangles": 5276,
+      "sourceName": "Globus pallidus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-49172e838b7d.glb",
+      "materialSlots": 1
+    },
+    "nervous-e1ec780076f9": {
+      "triangles": 5276,
+      "bytes": 127744,
+      "sha256": "9cb59b544b1a65cc1c5a7ecf0f31416a393053aa0ebbd78609d4568f6c8160ed",
+      "sourceTriangles": 5276,
+      "sourceName": "Globus pallidus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-e1ec780076f9.glb",
+      "materialSlots": 1
+    },
+    "nervous-c1c9d3b7739b": {
+      "triangles": 6961,
+      "bytes": 168312,
+      "sha256": "d76d37f8ec964be9c0e3c1e59c6179fc6cfebe9f97167ea36d09377bc1941039",
+      "sourceTriangles": 6961,
+      "sourceName": "Gracile lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-c1c9d3b7739b.glb",
+      "materialSlots": 1
+    },
+    "nervous-6ceeb5e1a776": {
+      "triangles": 6961,
+      "bytes": 168316,
+      "sha256": "652080623f7e7d89c76bf5dc0b8bf262904c4d3aad0378cbf1af8a45d7656d2a",
+      "sourceTriangles": 6961,
+      "sourceName": "Gracile lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-6ceeb5e1a776.glb",
+      "materialSlots": 1
+    },
+    "nervous-ed8a9b351007": {
+      "triangles": 10213,
+      "bytes": 246272,
+      "sha256": "099b2cf8e5af2612aae9b2327b3983eef6363378ac647ecf323f8a4fda4a99e5",
+      "sourceTriangles": 10213,
+      "sourceName": "Hippocampal commissure",
+      "url": "/models/atlas/enhanced/parts/nervous-ed8a9b351007.glb",
+      "materialSlots": 1
+    },
+    "nervous-d0617c81502c": {
+      "triangles": 1020,
+      "bytes": 25588,
+      "sha256": "416f91a9f62abd5670e574f8d05c80b7a83266cfaf7d64aea76f9e81276c4b8f",
+      "sourceTriangles": 1020,
+      "sourceName": "Hippocampus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-d0617c81502c.glb",
+      "materialSlots": 1
+    },
+    "nervous-3199f85a1a17": {
+      "triangles": 1020,
+      "bytes": 25592,
+      "sha256": "f66e0f85d404292eca71cb225ab5e5c5a12192acb657a24d5747c60f39c8aa64",
+      "sourceTriangles": 1020,
+      "sourceName": "Hippocampus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-3199f85a1a17.glb",
+      "materialSlots": 1
+    },
+    "nervous-ffe315001eb7": {
+      "triangles": 4258,
+      "bytes": 103724,
+      "sha256": "a6dd0b61858fe239dae2a4dac1df201f5a8885d1665d7d2a9547d0532b12088f",
+      "sourceTriangles": 4258,
+      "sourceName": "Hypothalamus",
+      "url": "/models/atlas/enhanced/parts/nervous-ffe315001eb7.glb",
+      "materialSlots": 1
+    },
+    "nervous-82d2c4f5c123": {
+      "triangles": 464,
+      "bytes": 12296,
+      "sha256": "b306dd69b4d5a389dead4b4495e23e18d05db7fba0bb686350fed2da3f7c8ecd",
+      "sourceTriangles": 464,
+      "sourceName": "Inferior colliculus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-82d2c4f5c123.glb",
+      "materialSlots": 1
+    },
+    "nervous-499178c2bb5f": {
+      "triangles": 464,
+      "bytes": 12296,
+      "sha256": "682e1f135d596d7d6fdced4985c23618baafdb827b8eb1e8fae5f64bfd0f567a",
+      "sourceTriangles": 464,
+      "sourceName": "Inferior colliculus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-499178c2bb5f.glb",
+      "materialSlots": 1
+    },
+    "nervous-5aa3a1b6bf8e": {
+      "triangles": 742,
+      "bytes": 20208,
+      "sha256": "550551b6793183dc63351b6bf9beea45e6e3b7ab4c89edb66259e0119573606f",
+      "sourceTriangles": 742,
+      "sourceName": "Inferior frontal sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-5aa3a1b6bf8e.glb",
+      "materialSlots": 2
+    },
+    "nervous-1dae236466c9": {
+      "triangles": 742,
+      "bytes": 20208,
+      "sha256": "be09083bdb210c7d6459af91be3b369c9a89aeb057662d4e05c346dc4adcecc6",
+      "sourceTriangles": 742,
+      "sourceName": "Inferior frontal sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-1dae236466c9.glb",
+      "materialSlots": 2
+    },
+    "nervous-db8aea1e19b2": {
+      "triangles": 894,
+      "bytes": 22896,
+      "sha256": "b1c168049eb9be79657c4c50a534d9deb06cb70c10ae3f12f9c707a99e876d86",
+      "sourceTriangles": 894,
+      "sourceName": "Inferior occipital gyrus and sulcus*.l",
+      "url": "/models/atlas/enhanced/parts/nervous-db8aea1e19b2.glb",
+      "materialSlots": 2
+    },
+    "nervous-82cc3065fdd1": {
+      "triangles": 894,
+      "bytes": 22900,
+      "sha256": "67d8e8e3b08e0cdf35dc40efce25002b8627eb1e09b07cfb7148d06af1ed53c6",
+      "sourceTriangles": 894,
+      "sourceName": "Inferior occipital gyrus and sulcus*.r",
+      "url": "/models/atlas/enhanced/parts/nervous-82cc3065fdd1.glb",
+      "materialSlots": 2
+    },
+    "nervous-aaf0c1f66428": {
+      "triangles": 7787,
+      "bytes": 188140,
+      "sha256": "05184a9f08d3e52d22a26aa11613ce14ddcb0d542fb4bc9ba062ee0d181e38b8",
+      "sourceTriangles": 7787,
+      "sourceName": "Inferior semilunar lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-aaf0c1f66428.glb",
+      "materialSlots": 1
+    },
+    "nervous-8d915f604940": {
+      "triangles": 7787,
+      "bytes": 188144,
+      "sha256": "2ad6dd91f7fdf606759b0a74b78b3c86ccaa9b79db9d24cefef26029755bc666",
+      "sourceTriangles": 7787,
+      "sourceName": "Inferior semilunar lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-8d915f604940.glb",
+      "materialSlots": 1
+    },
+    "nervous-b857b581e288": {
+      "triangles": 1498,
+      "bytes": 37364,
+      "sha256": "d81aa61af97c61feab85f406aecf385d0291481bf47dc50950a9560a36a5c580",
+      "sourceTriangles": 1498,
+      "sourceName": "Inferior temporal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-b857b581e288.glb",
+      "materialSlots": 2
+    },
+    "nervous-554eb91f140b": {
+      "triangles": 1498,
+      "bytes": 37364,
+      "sha256": "fc7c78056c3acff31a5a9d2b43c1126fbbaabd6fe140b2bf9e6dfcd56e59d297",
+      "sourceTriangles": 1498,
+      "sourceName": "Inferior temporal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-554eb91f140b.glb",
+      "materialSlots": 2
+    },
+    "nervous-5301e4c768de": {
+      "triangles": 246,
+      "bytes": 7340,
+      "sha256": "424de0828d5495b9cb32a6020d2aed521de275ff6ef1f7d9c7f812492c7a9981",
+      "sourceTriangles": 246,
+      "sourceName": "Inferior temporal sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-5301e4c768de.glb",
+      "materialSlots": 2
+    },
+    "nervous-cdcc4c291b81": {
+      "triangles": 246,
+      "bytes": 7344,
+      "sha256": "420752421874d5ef3fdd5924b2005c1ad6ce123251b4ba8b4d8ac0970d3969ab",
+      "sourceTriangles": 246,
+      "sourceName": "Inferior temporal sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-cdcc4c291b81.glb",
+      "materialSlots": 2
+    },
+    "nervous-db03cc9be23e": {
+      "triangles": 740,
+      "bytes": 19192,
+      "sha256": "e4ae1ccd87cf0bed81fefb55df25d59534e3ab9d6f43ebacfabd61153d4e27cb",
+      "sourceTriangles": 740,
+      "sourceName": "Insula (Subcentral gyrus and ant. and post. sulci*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-db03cc9be23e.glb",
+      "materialSlots": 2
+    },
+    "nervous-a0d69918e9be": {
+      "triangles": 740,
+      "bytes": 19192,
+      "sha256": "faabdd416663f836b9d3e2544790ff132b5734e38cb79ba205d8ec54121f095a",
+      "sourceTriangles": 740,
+      "sourceName": "Insula (Subcentral gyrus and ant. and post. sulci*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-a0d69918e9be.glb",
+      "materialSlots": 2
+    },
+    "nervous-220234a72e9b": {
+      "triangles": 852,
+      "bytes": 21892,
+      "sha256": "e4027dd773d8506a85fbc499c7db23d5934a3bde5d737a3d604e8990d95ff83d",
+      "sourceTriangles": 852,
+      "sourceName": "Intraparietal sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-220234a72e9b.glb",
+      "materialSlots": 2
+    },
+    "nervous-bdc84c810c75": {
+      "triangles": 852,
+      "bytes": 21892,
+      "sha256": "bcf7748fb853c14909c471da7c6e690f9646a18353f0e84d11610681d51d7631",
+      "sourceTriangles": 852,
+      "sourceName": "Intraparietal sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-bdc84c810c75.glb",
+      "materialSlots": 2
+    },
+    "nervous-b18e0b1a1d3a": {
+      "triangles": 854,
+      "bytes": 21936,
+      "sha256": "2ae7935c3a874420da9aac579b35126293bacd09f73204afe128e7fedb320d47",
+      "sourceTriangles": 854,
+      "sourceName": "Lateral occipital gyrus (Middle occipital gyrus*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-b18e0b1a1d3a.glb",
+      "materialSlots": 2
+    },
+    "nervous-40472ee2db03": {
+      "triangles": 854,
+      "bytes": 21940,
+      "sha256": "4441791de3d2db37d272190abbda9527f1eaff9e5e0bd76a4f28c1395efaa88c",
+      "sourceTriangles": 854,
+      "sourceName": "Lateral occipital gyrus (Middle occipital gyrus*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-40472ee2db03.glb",
+      "materialSlots": 2
+    },
+    "nervous-138afb929716": {
+      "triangles": 866,
+      "bytes": 23064,
+      "sha256": "056573f29618f602e52124044a87002b24b353da391ebfb5388079ab31d992c0",
+      "sourceTriangles": 866,
+      "sourceName": "Lateral occipitotemporal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-138afb929716.glb",
+      "materialSlots": 2
+    },
+    "nervous-5626e27bd7c1": {
+      "triangles": 866,
+      "bytes": 23068,
+      "sha256": "e2a633a8352b6e368dd68ec6405edb867d9eeb0f2140dab1c5299b8f39050066",
+      "sourceTriangles": 866,
+      "sourceName": "Lateral occipitotemporal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-5626e27bd7c1.glb",
+      "materialSlots": 2
+    },
+    "nervous-80f9498c3053": {
+      "triangles": 44,
+      "bytes": 2644,
+      "sha256": "84558acb71f4b150c21d024a39276144806eedcf7d6c0ceca8f3fc0f233bacaf",
+      "sourceTriangles": 44,
+      "sourceName": "Lateral spinothalamic tract",
+      "url": "/models/atlas/enhanced/parts/nervous-80f9498c3053.glb",
+      "materialSlots": 1
+    },
+    "nervous-06019156046c": {
+      "triangles": 1658,
+      "bytes": 41480,
+      "sha256": "b5312d14cf9a7badce22d1f1dc97d9c8d9297a252210085542c0c4168df43fa8",
+      "sourceTriangles": 1658,
+      "sourceName": "Lingual gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-06019156046c.glb",
+      "materialSlots": 2
+    },
+    "nervous-e04f69d8a794": {
+      "triangles": 1658,
+      "bytes": 41480,
+      "sha256": "d101020b7efcd9edcf33764869540b12b15f0aa07df5332048ea9d3722e429ba",
+      "sourceTriangles": 1658,
+      "sourceName": "Lingual gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-e04f69d8a794.glb",
+      "materialSlots": 2
+    },
+    "nervous-704dbfeafac5": {
+      "triangles": 1028,
+      "bytes": 26124,
+      "sha256": "f25b5450004392335942486ff57356fa442d364f5338141cd847e50c7e5941de",
+      "sourceTriangles": 1028,
+      "sourceName": "Lingula of cerebellum",
+      "url": "/models/atlas/enhanced/parts/nervous-704dbfeafac5.glb",
+      "materialSlots": 1
+    },
+    "nervous-5661601293a3": {
+      "triangles": 382,
+      "bytes": 10652,
+      "sha256": "d0d29d411eed940a04346bc0339318ca1c807dcf1ee7e602ca288740fea7af94",
+      "sourceTriangles": 382,
+      "sourceName": "Lunate sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-5661601293a3.glb",
+      "materialSlots": 2
+    },
+    "nervous-92e465d1bc22": {
+      "triangles": 382,
+      "bytes": 10652,
+      "sha256": "0a0764722472d23543df33a8e087c7d3a4cd5aeef7d5c435a80c8b38b6569882",
+      "sourceTriangles": 382,
+      "sourceName": "Lunate sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-92e465d1bc22.glb",
+      "materialSlots": 2
+    },
+    "nervous-aac926c5a73d": {
+      "triangles": 858,
+      "bytes": 23136,
+      "sha256": "f4ff0fe3753e57078df6404b8799bc2375f4db4057ce5660fa99bca67e927f72",
+      "sourceTriangles": 858,
+      "sourceName": "Medial occipitotemporal gyrus (Parahippocampal*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-aac926c5a73d.glb",
+      "materialSlots": 2
+    },
+    "nervous-2eeb6120a3c1": {
+      "triangles": 858,
+      "bytes": 23136,
+      "sha256": "e37be330777cc9f9abc017d4d922063f3491d9ad49b333033eef78f0da41774f",
+      "sourceTriangles": 858,
+      "sourceName": "Medial occipitotemporal gyrus (Parahippocampal*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-2eeb6120a3c1.glb",
+      "materialSlots": 2
+    },
+    "nervous-01d742a74aa4": {
+      "triangles": 6080,
+      "bytes": 147040,
+      "sha256": "fc0490b4acf09cbc2821f0e7bd2772b604228d5066a93185c597b4b1dd56b62e",
+      "sourceTriangles": 6080,
+      "sourceName": "Medulla oblongata.l",
+      "url": "/models/atlas/enhanced/parts/nervous-01d742a74aa4.glb",
+      "materialSlots": 1
+    },
+    "nervous-76b09a1859cc": {
+      "triangles": 6080,
+      "bytes": 147040,
+      "sha256": "807b381827e93fea33fd44a358123b08c47d803eb2beb0dd312de889e75ddb8e",
+      "sourceTriangles": 6080,
+      "sourceName": "Medulla oblongata.r",
+      "url": "/models/atlas/enhanced/parts/nervous-76b09a1859cc.glb",
+      "materialSlots": 1
+    },
+    "nervous-ba1aa8e66e37": {
+      "triangles": 6092,
+      "bytes": 147356,
+      "sha256": "2a5e382b17d0dd2c09d7dd1e60c7f11e111d0458d2d05b54f31a07fc988bbf73",
+      "sourceTriangles": 6092,
+      "sourceName": "Midbrain.l",
+      "url": "/models/atlas/enhanced/parts/nervous-ba1aa8e66e37.glb",
+      "materialSlots": 1
+    },
+    "nervous-891561a7a54b": {
+      "triangles": 6092,
+      "bytes": 147356,
+      "sha256": "cc15e0c402f2c7ad84100f9e6b508f330744538dac673aced3f7926b2a61db36",
+      "sourceTriangles": 6092,
+      "sourceName": "Midbrain.r",
+      "url": "/models/atlas/enhanced/parts/nervous-891561a7a54b.glb",
+      "materialSlots": 1
+    },
+    "nervous-112ee3e880a5": {
+      "triangles": 2277,
+      "bytes": 56108,
+      "sha256": "b88d02224d2f3c4c266fe61db3e4a2701e729de28339a37ee0f82f7255606142",
+      "sourceTriangles": 2277,
+      "sourceName": "Middle frontal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-112ee3e880a5.glb",
+      "materialSlots": 2
+    },
+    "nervous-7e0a5fe33801": {
+      "triangles": 2277,
+      "bytes": 56112,
+      "sha256": "73b291841960450ae32484ed69cd4e64d3e554bb349e80d5b20ce5379457396f",
+      "sourceTriangles": 2277,
+      "sourceName": "Middle frontal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-7e0a5fe33801.glb",
+      "materialSlots": 2
+    },
+    "nervous-fce3e7a4f116": {
+      "triangles": 1312,
+      "bytes": 32904,
+      "sha256": "4824d2cabf5ff8fd1809e8a9d2fa64c44f5ec01b5baf34b0c81b4dd7863c14a2",
+      "sourceTriangles": 1312,
+      "sourceName": "Middle temporal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-fce3e7a4f116.glb",
+      "materialSlots": 2
+    },
+    "nervous-a487ca604456": {
+      "triangles": 1312,
+      "bytes": 32908,
+      "sha256": "42f7318bfbbcc28c94237ab593ec2f27f2cf44dd06561252368ee632a171210e",
+      "sourceTriangles": 1312,
+      "sourceName": "Middle temporal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-a487ca604456.glb",
+      "materialSlots": 2
+    },
+    "nervous-95b081856bd0": {
+      "triangles": 1012,
+      "bytes": 25496,
+      "sha256": "1ce2a683639ccc87b8e700fbd852d4985247bb7153bfbf3d47b8a758a1627787",
+      "sourceTriangles": 1012,
+      "sourceName": "Nodule of vermis",
+      "url": "/models/atlas/enhanced/parts/nervous-95b081856bd0.glb",
+      "materialSlots": 1
+    },
+    "nervous-64eb42d9ad90": {
+      "triangles": 487,
+      "bytes": 13112,
+      "sha256": "866bc5776e1a2011048b4d3311cbc5d8231f93a6c81bf54ffedf8407c2aa101c",
+      "sourceTriangles": 487,
+      "sourceName": "Occipitotemporal sulcus (Lateral part*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-64eb42d9ad90.glb",
+      "materialSlots": 2
+    },
+    "nervous-cf0204f5f8ba": {
+      "triangles": 487,
+      "bytes": 13112,
+      "sha256": "2babc064ca9afb5f7cedd033ee8ec199bbfb5c10d3f2500628724d5f96be904d",
+      "sourceTriangles": 487,
+      "sourceName": "Occipitotemporal sulcus (Lateral part*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-cf0204f5f8ba.glb",
+      "materialSlots": 2
+    },
+    "nervous-89106df45adf": {
+      "triangles": 548,
+      "bytes": 14564,
+      "sha256": "f1951283b1315101103746491cdd604345842729ce792356c90abec9053cbb31",
+      "sourceTriangles": 548,
+      "sourceName": "Olfactory sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-89106df45adf.glb",
+      "materialSlots": 2
+    },
+    "nervous-4119284b9004": {
+      "triangles": 548,
+      "bytes": 14568,
+      "sha256": "897ed82ab75a051c50cd3b36f0ecec0d5178f84e1a61e761fc3e98e86c756760",
+      "sourceTriangles": 548,
+      "sourceName": "Olfactory sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-4119284b9004.glb",
+      "materialSlots": 2
+    },
+    "nervous-6815a3acb97e": {
+      "triangles": 740,
+      "bytes": 19196,
+      "sha256": "9ebd93379aeac76f6941b5893cdd3ae0b1592c4cff7fea3716d1643782be8423",
+      "sourceTriangles": 740,
+      "sourceName": "Opercular part of inferior frontal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-6815a3acb97e.glb",
+      "materialSlots": 2
+    },
+    "nervous-4131e97c0527": {
+      "triangles": 740,
+      "bytes": 19200,
+      "sha256": "cc901a5c0772a2b6917b0a18f3758474ce8263e7b907078eedb47dc9fac86560",
+      "sourceTriangles": 740,
+      "sourceName": "Opercular part of inferior frontal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-4131e97c0527.glb",
+      "materialSlots": 2
+    },
+    "nervous-702dbd7b3ade": {
+      "triangles": 656,
+      "bytes": 17180,
+      "sha256": "d8da0783b0c3e157f0ac0efda630c31e22951e6664f8beee2e25083338063a65",
+      "sourceTriangles": 656,
+      "sourceName": "Orbital gyri (Frontomarginal gyrus and sulcus*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-702dbd7b3ade.glb",
+      "materialSlots": 2
+    },
+    "nervous-0188123618f3": {
+      "triangles": 656,
+      "bytes": 17184,
+      "sha256": "b688a9a7fd4d6c2b3cf7ac11ca87ca5e38d892fe71bc89d4b85df4698555fd8e",
+      "sourceTriangles": 656,
+      "sourceName": "Orbital gyri (Frontomarginal gyrus and sulcus*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-0188123618f3.glb",
+      "materialSlots": 2
+    },
+    "nervous-5fdaeaab7085": {
+      "triangles": 186,
+      "bytes": 5896,
+      "sha256": "c3d5a13c53104b235d0f12c8edc06bc95297dfb8805cd9ab967289f33fded7ee",
+      "sourceTriangles": 186,
+      "sourceName": "Orbital part of  inferior frontal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-5fdaeaab7085.glb",
+      "materialSlots": 2
+    },
+    "nervous-b3b0185a61f8": {
+      "triangles": 186,
+      "bytes": 5896,
+      "sha256": "8410f9ecd5051d39ae769570c75342ba6d5f44643f917f227b4a56585dd246ae",
+      "sourceTriangles": 186,
+      "sourceName": "Orbital part of  inferior frontal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-b3b0185a61f8.glb",
+      "materialSlots": 2
+    },
+    "nervous-6e66975e02e2": {
+      "triangles": 200,
+      "bytes": 6232,
+      "sha256": "129b05a7f7ff34084bf9724b8b6dd6a02c8e9e5d44783a6bf7dda507bb84221c",
+      "sourceTriangles": 200,
+      "sourceName": "Orbital sulci (Lateral Orbital sulcus*).l",
+      "url": "/models/atlas/enhanced/parts/nervous-6e66975e02e2.glb",
+      "materialSlots": 2
+    },
+    "nervous-9f1430b3b568": {
+      "triangles": 200,
+      "bytes": 6232,
+      "sha256": "940e65d534764b404bd579e6b61019a2c6428109a3cf1ca23bd0d94e943af501",
+      "sourceTriangles": 200,
+      "sourceName": "Orbital sulci (Lateral Orbital sulcus*).r",
+      "url": "/models/atlas/enhanced/parts/nervous-9f1430b3b568.glb",
+      "materialSlots": 2
+    },
+    "nervous-71983e9deea9": {
+      "triangles": 746,
+      "bytes": 19392,
+      "sha256": "ff015cc3a482a99b57b2836ef4180ff2719b9473fc48783ac177cbefe855d2e9",
+      "sourceTriangles": 746,
+      "sourceName": "Paracentral gyrus and sulcus*.l",
+      "url": "/models/atlas/enhanced/parts/nervous-71983e9deea9.glb",
+      "materialSlots": 2
+    },
+    "nervous-951e837f4f77": {
+      "triangles": 746,
+      "bytes": 19396,
+      "sha256": "f06f7863fcfada0368e41f9b51388db3238c5138bfe7044b9c1298bb6f8c0156",
+      "sourceTriangles": 746,
+      "sourceName": "Paracentral gyrus and sulcus*.r",
+      "url": "/models/atlas/enhanced/parts/nervous-951e837f4f77.glb",
+      "materialSlots": 2
+    },
+    "nervous-801b8394254d": {
+      "triangles": 668,
+      "bytes": 17516,
+      "sha256": "f8168d26a9f8c6ffc30c9f5d204adf2bf541f1db5ec69fc6d15ae62fc2c5e5d0",
+      "sourceTriangles": 668,
+      "sourceName": "Paracentral sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-801b8394254d.glb",
+      "materialSlots": 2
+    },
+    "nervous-3bc81534a964": {
+      "triangles": 668,
+      "bytes": 17520,
+      "sha256": "1223e1b8f6848113c7dd948b320a9feab3fd042e9c71c38bda67fc4e0af12283",
+      "sourceTriangles": 668,
+      "sourceName": "Paracentral sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-3bc81534a964.glb",
+      "materialSlots": 2
+    },
+    "nervous-62d82924e8f8": {
+      "triangles": 1636,
+      "bytes": 40804,
+      "sha256": "73d4c75ae772680d2b92d095eed29d411fee2d0d5c3554fd1df3ba61241a8b12",
+      "sourceTriangles": 1636,
+      "sourceName": "Parieto-occipital sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-62d82924e8f8.glb",
+      "materialSlots": 2
+    },
+    "nervous-4c59c0ae85cf": {
+      "triangles": 1636,
+      "bytes": 40804,
+      "sha256": "9cde357f5d201ecff419fc763ab48351b74ff15556c67035775dd1bb79d9a426",
+      "sourceTriangles": 1636,
+      "sourceName": "Parieto-occipital sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-4c59c0ae85cf.glb",
+      "materialSlots": 2
+    },
+    "nervous-3ffa3da2fb15": {
+      "triangles": 1153,
+      "bytes": 29104,
+      "sha256": "cfd23b6b0ef7e6788713c86d2bab46049f8f457ed178e02ee1f16ada78024d79",
+      "sourceTriangles": 1153,
+      "sourceName": "Postcentral gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-3ffa3da2fb15.glb",
+      "materialSlots": 2
+    },
+    "nervous-897df96ebfc7": {
+      "triangles": 1153,
+      "bytes": 29104,
+      "sha256": "04b06b41dbbe960bcbf7b7f881961bf4630c23a58b7fc65cbe72d575f5b3fa58",
+      "sourceTriangles": 1153,
+      "sourceName": "Postcentral gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-897df96ebfc7.glb",
+      "materialSlots": 2
+    },
+    "nervous-07bad9ece57d": {
+      "triangles": 1189,
+      "bytes": 29940,
+      "sha256": "ae1bec18b9cf85b1cb3717304489fdbf805222820a52c77f9c4c5c4a999bcd5f",
+      "sourceTriangles": 1189,
+      "sourceName": "Postcentral sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-07bad9ece57d.glb",
+      "materialSlots": 2
+    },
+    "nervous-6fa5b620d21c": {
+      "triangles": 1189,
+      "bytes": 29940,
+      "sha256": "6381509f1ea2a01c994eaec8d6cefea5609ac0f42d10c36783d4ccfa768b6600",
+      "sourceTriangles": 1189,
+      "sourceName": "Postcentral sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-6fa5b620d21c.glb",
+      "materialSlots": 2
+    },
+    "nervous-12f9b9bf0f33": {
+      "triangles": 824,
+      "bytes": 20888,
+      "sha256": "8af2391ee94736f50c9eb32bc70b17d1f832fa950fccc19505f5594c6bd46295",
+      "sourceTriangles": 824,
+      "sourceName": "Posterior commissure",
+      "url": "/models/atlas/enhanced/parts/nervous-12f9b9bf0f33.glb",
+      "materialSlots": 1
+    },
+    "nervous-a5c038a3ce6d": {
+      "triangles": 3618,
+      "bytes": 88072,
+      "sha256": "24279b86ebdab607c397b6b4c32d443fda1f1f14bb8d0a7f707b9b7be77be275",
+      "sourceTriangles": 3618,
+      "sourceName": "Posterior quadrangular lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-a5c038a3ce6d.glb",
+      "materialSlots": 1
+    },
+    "nervous-5307faa07da1": {
+      "triangles": 3618,
+      "bytes": 88072,
+      "sha256": "26d9b8a5ccc7fbf3b423d06d4f57cfb65e169ce68fd17c2ab102ac6414a9a469",
+      "sourceTriangles": 3618,
+      "sourceName": "Posterior quadrangular lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-5307faa07da1.glb",
+      "materialSlots": 1
+    },
+    "nervous-bd96cfce546a": {
+      "triangles": 1532,
+      "bytes": 38180,
+      "sha256": "519c42610ebfa152355f440f7f277eead80e01303cdbea689bef01e1015d2dbb",
+      "sourceTriangles": 1532,
+      "sourceName": "Precentral gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-bd96cfce546a.glb",
+      "materialSlots": 2
+    },
+    "nervous-3bb1cced2b23": {
+      "triangles": 1532,
+      "bytes": 38184,
+      "sha256": "251220a1c91d5123d0500a0ae789e9c9742284d52a5e500a59f2ee89f0dc9a23",
+      "sourceTriangles": 1532,
+      "sourceName": "Precentral gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-3bb1cced2b23.glb",
+      "materialSlots": 2
+    },
+    "nervous-d321a7e8fdb9": {
+      "triangles": 568,
+      "bytes": 15072,
+      "sha256": "3be054317682aa4a82be190ff626dc8261b4c3e1c306871b35ae70f520d8e519",
+      "sourceTriangles": 568,
+      "sourceName": "Precentral sulcus (Superior part)*.l",
+      "url": "/models/atlas/enhanced/parts/nervous-d321a7e8fdb9.glb",
+      "materialSlots": 2
+    },
+    "nervous-1fb8e8343eb8": {
+      "triangles": 568,
+      "bytes": 15072,
+      "sha256": "91244a6c86a067a5a27b3f88018469828b14af8a17bc2648addc9bf75e4f4f6e",
+      "sourceTriangles": 568,
+      "sourceName": "Precentral sulcus (Superior part)*.r",
+      "url": "/models/atlas/enhanced/parts/nervous-1fb8e8343eb8.glb",
+      "materialSlots": 2
+    },
+    "nervous-f80a29f9bbac": {
+      "triangles": 780,
+      "bytes": 20132,
+      "sha256": "b69641c16666a12a143fb99126b6b8d85f89a822a12ef5a7c43523448a775e1c",
+      "sourceTriangles": 780,
+      "sourceName": "Precentral sulcus (inferior part)*.l",
+      "url": "/models/atlas/enhanced/parts/nervous-f80a29f9bbac.glb",
+      "materialSlots": 2
+    },
+    "nervous-39f61fce64de": {
+      "triangles": 780,
+      "bytes": 20136,
+      "sha256": "d67c8a4c609512d8a751af8cec9be1b91bea29c1e5f5b16109d4869cbf756cf0",
+      "sourceTriangles": 780,
+      "sourceName": "Precentral sulcus (inferior part)*.r",
+      "url": "/models/atlas/enhanced/parts/nervous-39f61fce64de.glb",
+      "materialSlots": 2
+    },
+    "nervous-8cf1aa91bb51": {
+      "triangles": 1300,
+      "bytes": 32644,
+      "sha256": "d1ad0a37fac85eccb66ed6dea5b56b870be18c6cc36340b6f6514e641da434cf",
+      "sourceTriangles": 1300,
+      "sourceName": "Precuneus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-8cf1aa91bb51.glb",
+      "materialSlots": 2
+    },
+    "nervous-e24780d7debd": {
+      "triangles": 1300,
+      "bytes": 32648,
+      "sha256": "29256b060250d77ac684a710ed81d14da67284eb6e096e24a6a831363c9b9e6b",
+      "sourceTriangles": 1300,
+      "sourceName": "Precuneus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-e24780d7debd.glb",
+      "materialSlots": 2
+    },
+    "nervous-6ace1b8ebcf6": {
+      "triangles": 1150,
+      "bytes": 28704,
+      "sha256": "232b9bf967465f577192a91aab73ff855ad8b5bc5d66a7e6fb906a5b3be10c78",
+      "sourceTriangles": 1150,
+      "sourceName": "Putamen.l",
+      "url": "/models/atlas/enhanced/parts/nervous-6ace1b8ebcf6.glb",
+      "materialSlots": 1
+    },
+    "nervous-681db43feef0": {
+      "triangles": 1150,
+      "bytes": 28708,
+      "sha256": "86d1af40da549586e5e3f039f8a7330090e9e58dd0730693f6ef224b9f2f64c8",
+      "sourceTriangles": 1150,
+      "sourceName": "Putamen.r",
+      "url": "/models/atlas/enhanced/parts/nervous-681db43feef0.glb",
+      "materialSlots": 1
+    },
+    "nervous-ecfaf2df7a2d": {
+      "triangles": 960,
+      "bytes": 24152,
+      "sha256": "79f5f705aa5067a19eb0cb599dad7d4e640325318164e9addcade91348f359ad",
+      "sourceTriangles": 960,
+      "sourceName": "Pyramid of medulla oblongata.l",
+      "url": "/models/atlas/enhanced/parts/nervous-ecfaf2df7a2d.glb",
+      "materialSlots": 1
+    },
+    "nervous-8727320c8989": {
+      "triangles": 960,
+      "bytes": 24152,
+      "sha256": "6ebc1a2591a104d4e40678a0ebaaaa03b19e9be531fcc26dda4c47d96354e25f",
+      "sourceTriangles": 960,
+      "sourceName": "Pyramid of medulla oblongata.r",
+      "url": "/models/atlas/enhanced/parts/nervous-8727320c8989.glb",
+      "materialSlots": 1
+    },
+    "nervous-fddd2d60280b": {
+      "triangles": 1182,
+      "bytes": 29480,
+      "sha256": "3cb5d96929f2f2a857c901883c5430db1e0811f9b72289b264940a7ecd7a1a55",
+      "sourceTriangles": 1182,
+      "sourceName": "Pyramis of vermis",
+      "url": "/models/atlas/enhanced/parts/nervous-fddd2d60280b.glb",
+      "materialSlots": 1
+    },
+    "nervous-c180708dd7c8": {
+      "triangles": 508,
+      "bytes": 13628,
+      "sha256": "b3e3edc1d1ea5639652892aa788cabd3399810fa19547632ede9dcc8603b8644",
+      "sourceTriangles": 508,
+      "sourceName": "Straight gyrus (Gyrus rectus).l",
+      "url": "/models/atlas/enhanced/parts/nervous-c180708dd7c8.glb",
+      "materialSlots": 2
+    },
+    "nervous-a80d8670c8c0": {
+      "triangles": 508,
+      "bytes": 13632,
+      "sha256": "1f4d7d126fb03d6b02b01baa0f05aa56fcbee138e08c11cf95c61b5d445013bf",
+      "sourceTriangles": 508,
+      "sourceName": "Straight gyrus (Gyrus rectus).r",
+      "url": "/models/atlas/enhanced/parts/nervous-a80d8670c8c0.glb",
+      "materialSlots": 2
+    },
+    "nervous-1cc1575ad785": {
+      "triangles": 842,
+      "bytes": 21324,
+      "sha256": "88710d5bd10fbcdd2c7bc42cc5123664f4aed5d0d977953d8bb9051784923ddf",
+      "sourceTriangles": 842,
+      "sourceName": "Stria medullaris thalami.l",
+      "url": "/models/atlas/enhanced/parts/nervous-1cc1575ad785.glb",
+      "materialSlots": 1
+    },
+    "nervous-efbe596af9cd": {
+      "triangles": 842,
+      "bytes": 21328,
+      "sha256": "78c16b1c2d2c5920acffc5e290cb77190e7d8e843b0e08b0e6f14bec2f73ed5b",
+      "sourceTriangles": 842,
+      "sourceName": "Stria medullaris thalami.r",
+      "url": "/models/atlas/enhanced/parts/nervous-efbe596af9cd.glb",
+      "materialSlots": 1
+    },
+    "nervous-cc946b87c524": {
+      "triangles": 561,
+      "bytes": 14920,
+      "sha256": "92a584b2ba9bdacd7a99a9262fabafe369af724a74f08609cfc8effe3e105ea2",
+      "sourceTriangles": 561,
+      "sourceName": "Subparietal sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-cc946b87c524.glb",
+      "materialSlots": 2
+    },
+    "nervous-4f5906f68a30": {
+      "triangles": 561,
+      "bytes": 14920,
+      "sha256": "ac36d83b9612d0acfbeabc64fa7b4e0537f30e8d87d166c2c97d4737177cf6a4",
+      "sourceTriangles": 561,
+      "sourceName": "Subparietal sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-4f5906f68a30.glb",
+      "materialSlots": 2
+    },
+    "nervous-dc6c16408475": {
+      "triangles": 360,
+      "bytes": 10080,
+      "sha256": "0577a4108b9a625fa293f35b4aa3c1b4a05f734ed0c3dcda17e4205aeac32f3b",
+      "sourceTriangles": 360,
+      "sourceName": "Sulcus interm_prim-Jensen.l",
+      "url": "/models/atlas/enhanced/parts/nervous-dc6c16408475.glb",
+      "materialSlots": 2
+    },
+    "nervous-86383f8d8e10": {
+      "triangles": 360,
+      "bytes": 10080,
+      "sha256": "9df6d17ef3a6c3397eb94d4ee3a99824ffaae5c412c3b7ad0615ad3baac72c11",
+      "sourceTriangles": 360,
+      "sourceName": "Sulcus interm_prim-Jensen.r",
+      "url": "/models/atlas/enhanced/parts/nervous-86383f8d8e10.glb",
+      "materialSlots": 2
+    },
+    "nervous-7ba8f807eba6": {
+      "triangles": 8474,
+      "bytes": 207016,
+      "sha256": "1a3f72c14ba2e3f5e268bd16869b1429b9bbee8e5c815cd826913ab6ed42f1f4",
+      "sourceTriangles": 8474,
+      "sourceName": "Superior cerebellar peduncle.l",
+      "url": "/models/atlas/enhanced/parts/nervous-7ba8f807eba6.glb",
+      "materialSlots": 1
+    },
+    "nervous-083b7e103f1c": {
+      "triangles": 8474,
+      "bytes": 207020,
+      "sha256": "7251c834175a41fe05311f349faec5d283a1f3e1696a1c39873e34d1be0f28ee",
+      "sourceTriangles": 8474,
+      "sourceName": "Superior cerebellar peduncle.r",
+      "url": "/models/atlas/enhanced/parts/nervous-083b7e103f1c.glb",
+      "materialSlots": 1
+    },
+    "nervous-58ece3ad3b52": {
+      "triangles": 458,
+      "bytes": 12148,
+      "sha256": "ba2a1d5a345052a895ccd3f4b9a924dd96fb7950b0d032356f730c2d71751eac",
+      "sourceTriangles": 458,
+      "sourceName": "Superior colliculus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-58ece3ad3b52.glb",
+      "materialSlots": 1
+    },
+    "nervous-e0604cd2907f": {
+      "triangles": 458,
+      "bytes": 12148,
+      "sha256": "da82e65bb17923809b6881cb7e16e768f502c464af6fe9e74486a574e8c41dd3",
+      "sourceTriangles": 458,
+      "sourceName": "Superior colliculus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-e0604cd2907f.glb",
+      "materialSlots": 1
+    },
+    "nervous-30d381fc4eb3": {
+      "triangles": 3735,
+      "bytes": 91148,
+      "sha256": "36ce4f680a9a738557238338f6a828492b9450b459805e3034affeb8a756ac61",
+      "sourceTriangles": 3735,
+      "sourceName": "Superior frontal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-30d381fc4eb3.glb",
+      "materialSlots": 2
+    },
+    "nervous-4d24b7440b34": {
+      "triangles": 3735,
+      "bytes": 91152,
+      "sha256": "a52f586f45683439ef63f18bed5a568406e0bc5868ce17572f7fdd7752d7b970",
+      "sourceTriangles": 3735,
+      "sourceName": "Superior frontal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-4d24b7440b34.glb",
+      "materialSlots": 2
+    },
+    "nervous-9cd01b9d8280": {
+      "triangles": 1290,
+      "bytes": 32400,
+      "sha256": "89b17bbbb295d49a35184b9bdcf81a0043f20b5796524bcf28cd790f52eba330",
+      "sourceTriangles": 1290,
+      "sourceName": "Superior frontal sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-9cd01b9d8280.glb",
+      "materialSlots": 2
+    },
+    "nervous-9a6ecf08885f": {
+      "triangles": 1290,
+      "bytes": 32400,
+      "sha256": "edbc756e130a709d974a7d003e5e6ee9ff780bcf4c5290941f9a8dc1f3c8212a",
+      "sourceTriangles": 1290,
+      "sourceName": "Superior frontal sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-9a6ecf08885f.glb",
+      "materialSlots": 2
+    },
+    "nervous-ed06c5f6b480": {
+      "triangles": 1199,
+      "bytes": 30252,
+      "sha256": "727bcf294c66e2c933fccce55e77b6e95661af500a2a9c31de93701114e63357",
+      "sourceTriangles": 1199,
+      "sourceName": "Superior parietal lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-ed06c5f6b480.glb",
+      "materialSlots": 2
+    },
+    "nervous-d658c337b495": {
+      "triangles": 1199,
+      "bytes": 30252,
+      "sha256": "c5641e8d88231fb3713f9dd52ad0ff618566fb6c6b44fa4270962263569dbb6e",
+      "sourceTriangles": 1199,
+      "sourceName": "Superior parietal lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-d658c337b495.glb",
+      "materialSlots": 2
+    },
+    "nervous-fe4e51978ac3": {
+      "triangles": 8688,
+      "bytes": 210160,
+      "sha256": "fcb5003e2dfc053b1c5f53c1724b6761160c8ff548f328a666b6c2a1071c3c9e",
+      "sourceTriangles": 8688,
+      "sourceName": "Superior semilunar lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-fe4e51978ac3.glb",
+      "materialSlots": 1
+    },
+    "nervous-c51137eb11a9": {
+      "triangles": 8688,
+      "bytes": 210164,
+      "sha256": "accfdc7303765c370ae27f0731cf4a2920d1054bf15efa7dc11e6b4c7556ee52",
+      "sourceTriangles": 8688,
+      "sourceName": "Superior semilunar lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-c51137eb11a9.glb",
+      "materialSlots": 1
+    },
+    "nervous-7b121a60846c": {
+      "triangles": 1072,
+      "bytes": 27168,
+      "sha256": "283411e661f8fc4153e26a86451ecda5df3aa9ad759175cd78a40215d7fe9ab1",
+      "sourceTriangles": 1072,
+      "sourceName": "Superior temporal gyrus (Lateral part).l",
+      "url": "/models/atlas/enhanced/parts/nervous-7b121a60846c.glb",
+      "materialSlots": 2
+    },
+    "nervous-6270289c26cb": {
+      "triangles": 1072,
+      "bytes": 27164,
+      "sha256": "cf9c982fc9878b6210456e4730b6c0f0c1bff9cbbd0d98762f366772b9d78e01",
+      "sourceTriangles": 1072,
+      "sourceName": "Superior temporal gyrus (Lateral part).r",
+      "url": "/models/atlas/enhanced/parts/nervous-6270289c26cb.glb",
+      "materialSlots": 2
+    },
+    "nervous-5d7311be7be8": {
+      "triangles": 2374,
+      "bytes": 58424,
+      "sha256": "6076c7ac6229026cfefd20331f1422eec838be28d0dea8c924f62b81227a2141",
+      "sourceTriangles": 2374,
+      "sourceName": "Superior temporal sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-5d7311be7be8.glb",
+      "materialSlots": 2
+    },
+    "nervous-304e8333105d": {
+      "triangles": 2374,
+      "bytes": 58428,
+      "sha256": "a179a104901676db58421d5f81f90d98c954c983c89c09c49fb09a81e464d3fc",
+      "sourceTriangles": 2374,
+      "sourceName": "Superior temporal sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-304e8333105d.glb",
+      "materialSlots": 2
+    },
+    "nervous-dbd26ef14244": {
+      "triangles": 1510,
+      "bytes": 37660,
+      "sha256": "7259ed9b99998ed48f5b4469ccbc7d83aa184279a4b29be64a1c0a708f8f36b7",
+      "sourceTriangles": 1510,
+      "sourceName": "Supramarginal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-dbd26ef14244.glb",
+      "materialSlots": 2
+    },
+    "nervous-2100e0b530f3": {
+      "triangles": 1510,
+      "bytes": 37660,
+      "sha256": "326c8cc42c1122d2be89ec8b801c5f1b75d09cfb2014d3feba633270d47af2eb",
+      "sourceTriangles": 1510,
+      "sourceName": "Supramarginal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-2100e0b530f3.glb",
+      "materialSlots": 2
+    },
+    "nervous-ac2632d3e57b": {
+      "triangles": 2108,
+      "bytes": 53272,
+      "sha256": "8c59cc618f6a9f992475951a8bef5eecaf6202b8f7b325718a4f26ccb81e1e94",
+      "sourceTriangles": 2108,
+      "sourceName": "Tentorium cerebelli.l",
+      "url": "/models/atlas/enhanced/parts/nervous-ac2632d3e57b.glb",
+      "materialSlots": 1
+    },
+    "nervous-3c28b9893036": {
+      "triangles": 2108,
+      "bytes": 53272,
+      "sha256": "ab98b774f29dd3d082e5c6e06578db369ed31b85eb9ad6c712810f0251e6feec",
+      "sourceTriangles": 2108,
+      "sourceName": "Tentorium cerebelli.r",
+      "url": "/models/atlas/enhanced/parts/nervous-3c28b9893036.glb",
+      "materialSlots": 1
+    },
+    "nervous-ca5d5347110b": {
+      "triangles": 758,
+      "bytes": 19300,
+      "sha256": "0610057a67b164772b340a8a6096e21a27e07691721353d67080f85508d1adbb",
+      "sourceTriangles": 758,
+      "sourceName": "Thalamus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-ca5d5347110b.glb",
+      "materialSlots": 1
+    },
+    "nervous-e399bcc57cad": {
+      "triangles": 758,
+      "bytes": 19304,
+      "sha256": "ecc1aef76d0ffef66367fbec56bc8aff82fa24b77c52f26d4c7d3bc7945b15c2",
+      "sourceTriangles": 758,
+      "sourceName": "Thalamus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-e399bcc57cad.glb",
+      "materialSlots": 1
+    },
+    "nervous-82c3b239a1e6": {
+      "triangles": 3638,
+      "bytes": 88432,
+      "sha256": "ddeaed3654793c4e76d7f460555a44b13fbb2de20a6c9c077dec52df1ddde580",
+      "sourceTriangles": 3638,
+      "sourceName": "Tonsil of cerebellum.l",
+      "url": "/models/atlas/enhanced/parts/nervous-82c3b239a1e6.glb",
+      "materialSlots": 1
+    },
+    "nervous-464f51e802cd": {
+      "triangles": 3638,
+      "bytes": 88432,
+      "sha256": "90497d6a48a8044dcd59bafff88ab7af7d5b88f3a5e0e62b3d2f31c74602c0dd",
+      "sourceTriangles": 3638,
+      "sourceName": "Tonsil of cerebellum.r",
+      "url": "/models/atlas/enhanced/parts/nervous-464f51e802cd.glb",
+      "materialSlots": 1
+    },
+    "nervous-2bfb3f498334": {
+      "triangles": 242,
+      "bytes": 7240,
+      "sha256": "47b97658b56d810fc63f0554918140eff5835a9c8a99752a8c6afc7ba60fe3ac",
+      "sourceTriangles": 242,
+      "sourceName": "Transverse frontopolar gyrus and sulcus*.l",
+      "url": "/models/atlas/enhanced/parts/nervous-2bfb3f498334.glb",
+      "materialSlots": 2
+    },
+    "nervous-2e7428c5f0c0": {
+      "triangles": 242,
+      "bytes": 7244,
+      "sha256": "80a8a871b1f4c1e8115d16cf86fb2b609bde15517e36f2b19116051bd54cb3ad",
+      "sourceTriangles": 242,
+      "sourceName": "Transverse frontopolar gyrus and sulcus*.r",
+      "url": "/models/atlas/enhanced/parts/nervous-2e7428c5f0c0.glb",
+      "materialSlots": 2
+    },
+    "nervous-7e94452df78d": {
+      "triangles": 686,
+      "bytes": 17904,
+      "sha256": "4cf6f6a96e9cae26c48447f022221f52d3530bbe9165c709635add018710948a",
+      "sourceTriangles": 686,
+      "sourceName": "Transverse occipital sulcus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-7e94452df78d.glb",
+      "materialSlots": 2
+    },
+    "nervous-daaa9865a181": {
+      "triangles": 686,
+      "bytes": 17904,
+      "sha256": "dd1cc3ceea69723d2b818d24628334b838a2b7fec4af3e4488244d56afc594c5",
+      "sourceTriangles": 686,
+      "sourceName": "Transverse occipital sulcus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-daaa9865a181.glb",
+      "materialSlots": 2
+    },
+    "nervous-497f0430140c": {
+      "triangles": 504,
+      "bytes": 13532,
+      "sha256": "0880e8a9ffd9ba8386b497375e439eaa975470612ae4566cdf67a72baf0b6bca",
+      "sourceTriangles": 504,
+      "sourceName": "Triangular part of inferior frontal gyrus.l",
+      "url": "/models/atlas/enhanced/parts/nervous-497f0430140c.glb",
+      "materialSlots": 2
+    },
+    "nervous-089d57b59e5c": {
+      "triangles": 504,
+      "bytes": 13532,
+      "sha256": "24ad098aa95baef65d35c2f8ab7287807bc4ccec91de3fb3c229a976317778df",
+      "sourceTriangles": 504,
+      "sourceName": "Triangular part of inferior frontal gyrus.r",
+      "url": "/models/atlas/enhanced/parts/nervous-089d57b59e5c.glb",
+      "materialSlots": 2
+    },
+    "nervous-1a946245ff85": {
+      "triangles": 1178,
+      "bytes": 29384,
+      "sha256": "95a07c21f9d2ba4225e695d5093c507bb9d0462a60c56aed9b3dd079ec5dae6e",
+      "sourceTriangles": 1178,
+      "sourceName": "Tuber of vermis",
+      "url": "/models/atlas/enhanced/parts/nervous-1a946245ff85.glb",
+      "materialSlots": 1
+    },
+    "nervous-e732c6ea168d": {
+      "triangles": 2176,
+      "bytes": 54012,
+      "sha256": "e31bb5146b6e2cd84f1a2729f27c00714514ccac38ac18079f689af0e8a4cfd5",
+      "sourceTriangles": 2176,
+      "sourceName": "Uvula of vermis",
+      "url": "/models/atlas/enhanced/parts/nervous-e732c6ea168d.glb",
+      "materialSlots": 1
+    },
+    "nervous-b030ff94b39e": {
+      "triangles": 3144,
+      "bytes": 76840,
+      "sha256": "2f318ad10ffb54716253d7e630d8331a90054f9ab91dc1195e3098f3364d09f8",
+      "sourceTriangles": 3144,
+      "sourceName": "Wing of central lobule.l",
+      "url": "/models/atlas/enhanced/parts/nervous-b030ff94b39e.glb",
+      "materialSlots": 1
+    },
+    "nervous-29f6d2368a85": {
+      "triangles": 3144,
+      "bytes": 76840,
+      "sha256": "32433c5bfcbd363076dc2d15f84bdcd2b16f42c9e3e6d0ff7c055578ccfd5282",
+      "sourceTriangles": 3144,
+      "sourceName": "Wing of central lobule.r",
+      "url": "/models/atlas/enhanced/parts/nervous-29f6d2368a85.glb",
+      "materialSlots": 1
+    },
+    "viscera-c131725681eb": {
+      "triangles": 834,
+      "bytes": 21128,
+      "sha256": "00d9c402497c66a5fc21ba87bb0a67f424e3483ec25a104ee98a39ffecbf94ae",
+      "sourceTriangles": 834,
+      "sourceName": "Anterior lateral segment of liver (VI)",
+      "url": "/models/atlas/enhanced/parts/viscera-c131725681eb.glb",
+      "materialSlots": 1
+    },
+    "viscera-16dffec62dd0": {
+      "triangles": 881,
+      "bytes": 22268,
+      "sha256": "2da06bc815388f6a7290bc5c8732b987ccd08ffeb7f9b5b41c46fac3ae7f23e0",
+      "sourceTriangles": 881,
+      "sourceName": "Anterior medial segment of liver (V)",
+      "url": "/models/atlas/enhanced/parts/viscera-16dffec62dd0.glb",
+      "materialSlots": 1
+    },
+    "viscera-7144e8381d73": {
+      "triangles": 539,
+      "bytes": 14152,
+      "sha256": "f439ac884a5d339e478f452afbb0bf43d64f29e80526b4bb519262adb9abfebd",
+      "sourceTriangles": 539,
+      "sourceName": "Ascending colon",
+      "url": "/models/atlas/enhanced/parts/viscera-7144e8381d73.glb",
+      "materialSlots": 1
+    },
+    "viscera-42308d60fec6": {
+      "triangles": 765,
+      "bytes": 19700,
+      "sha256": "cac443ce118161b3597b0baa9f6f0b5a7522a8cd7899dc1ddfe45e0410c74d18",
+      "sourceTriangles": 765,
+      "sourceName": "Descending colon",
+      "url": "/models/atlas/enhanced/parts/viscera-42308d60fec6.glb",
+      "materialSlots": 1
+    },
+    "viscera-5ec83a0c5555": {
+      "triangles": 1750,
+      "bytes": 43356,
+      "sha256": "d56c7e47b67c88effec69bec396a18eaef5f35b6c790ac331a7ddf838094e2a9",
+      "sourceTriangles": 1750,
+      "sourceName": "Duodenum",
+      "url": "/models/atlas/enhanced/parts/viscera-5ec83a0c5555.glb",
+      "materialSlots": 1
+    },
+    "viscera-55fb05692bfa": {
+      "triangles": 2275,
+      "bytes": 57068,
+      "sha256": "3a4ae0ef02db39dc75a1322f64deb76dbc6617940e146f1839b534417edbac18",
+      "sourceTriangles": 2275,
+      "sourceName": "Inferior lobe of left lung",
+      "url": "/models/atlas/enhanced/parts/viscera-55fb05692bfa.glb",
+      "materialSlots": 6
+    },
+    "viscera-b8281e7a6657": {
+      "triangles": 2074,
+      "bytes": 52532,
+      "sha256": "2f15d32a6e9439751f202cef785221e0ac4cb4802e71bbe23abebe613b9b569d",
+      "sourceTriangles": 2074,
+      "sourceName": "Inferior lobe of right lung",
+      "url": "/models/atlas/enhanced/parts/viscera-b8281e7a6657.glb",
+      "materialSlots": 6
+    },
+    "viscera-e90bffcabbbd": {
+      "triangles": 856,
+      "bytes": 21656,
+      "sha256": "1d3e08be4c5596fd230dc7ca6c7ec2d673c05ac00580b50b6551954f64a43048",
+      "sourceTriangles": 856,
+      "sourceName": "Left anterior lateral segment of liver (III)",
+      "url": "/models/atlas/enhanced/parts/viscera-e90bffcabbbd.glb",
+      "materialSlots": 1
+    },
+    "viscera-634b19f82a4c": {
+      "triangles": 1178,
+      "bytes": 29596,
+      "sha256": "f73b7e0d5c3369545ad201b4613c0481eb31c65b88d685e573089625e6355a4b",
+      "sourceTriangles": 1178,
+      "sourceName": "Left medial segment of liver (IV)",
+      "url": "/models/atlas/enhanced/parts/viscera-634b19f82a4c.glb",
+      "materialSlots": 1
+    },
+    "viscera-aa18a1a66eb1": {
+      "triangles": 820,
+      "bytes": 20788,
+      "sha256": "c5db57f537abfade95705f71d52459f845578b665231443f17565cc95a50ecb2",
+      "sourceTriangles": 820,
+      "sourceName": "Left posterior lateral segment of liver (II)",
+      "url": "/models/atlas/enhanced/parts/viscera-aa18a1a66eb1.glb",
+      "materialSlots": 1
+    },
+    "viscera-f52ceaf6f472": {
+      "triangles": 2989,
+      "bytes": 74456,
+      "sha256": "e5332d490e5279585b73b1bd4f9347ed8ffb14d39fe49a5a7aae73dcee5c2859",
+      "sourceTriangles": 2989,
+      "sourceName": "Liver",
+      "url": "/models/atlas/enhanced/parts/viscera-f52ceaf6f472.glb",
+      "materialSlots": 2
+    },
+    "viscera-5d6b594ee9f5": {
+      "triangles": 1818,
+      "bytes": 45464,
+      "sha256": "983e81007beb3451f4e13ed6be947734046bec5c6c6a599058e494e1d22db6c2",
+      "sourceTriangles": 1818,
+      "sourceName": "Middle lobe of right lung",
+      "url": "/models/atlas/enhanced/parts/viscera-5d6b594ee9f5.glb",
+      "materialSlots": 3
+    },
+    "viscera-fa21863f12c9": {
+      "triangles": 5222,
+      "bytes": 126444,
+      "sha256": "c3a45946150cedd9c66ad20a7df72c08213fed6739f930ee4043dd01f1b4e462",
+      "sourceTriangles": 5222,
+      "sourceName": "Pancreas",
+      "url": "/models/atlas/enhanced/parts/viscera-fa21863f12c9.glb",
+      "materialSlots": 1
+    },
+    "viscera-e42d0312f2bb": {
+      "triangles": 594,
+      "bytes": 15364,
+      "sha256": "cc21887dec3498df15439c4afd54119524600ae5c56ce64648566ce9a01c009b",
+      "sourceTriangles": 594,
+      "sourceName": "Posterior lateral segment of liver (VII)",
+      "url": "/models/atlas/enhanced/parts/viscera-e42d0312f2bb.glb",
+      "materialSlots": 1
+    },
+    "viscera-0115b6309063": {
+      "triangles": 886,
+      "bytes": 22376,
+      "sha256": "ca2d9254e276f78455199f715b2d5f7511a16813705e6ea22f016b5a1083501b",
+      "sourceTriangles": 886,
+      "sourceName": "Posterior medial segment of liver (VIII)",
+      "url": "/models/atlas/enhanced/parts/viscera-0115b6309063.glb",
+      "materialSlots": 1
+    },
+    "viscera-36ccdaf8aa01": {
+      "triangles": 648,
+      "bytes": 16660,
+      "sha256": "64df187ba2ce5df7e1c491fdb87567cb6272f992d725c2e5af97764add8290ba",
+      "sourceTriangles": 648,
+      "sourceName": "Posterior segment of liver (I)",
+      "url": "/models/atlas/enhanced/parts/viscera-36ccdaf8aa01.glb",
+      "materialSlots": 1
+    },
+    "viscera-534a7fa1d51e": {
+      "triangles": 1665,
+      "bytes": 41640,
+      "sha256": "4b917fdc5b09ee53be4c8b1d3db9a5cf77334d7037eaaed58878b8303475792a",
+      "sourceTriangles": 1665,
+      "sourceName": "Sigmoid colon",
+      "url": "/models/atlas/enhanced/parts/viscera-534a7fa1d51e.glb",
+      "materialSlots": 1
+    },
+    "viscera-408f7e8ba786": {
+      "triangles": 1586,
+      "bytes": 39944,
+      "sha256": "e738f9d4adf0ad7393c678bdbb39be573aab5b56b08cf346cb1666b8c91d7eb9",
+      "sourceTriangles": 1586,
+      "sourceName": "Stomach",
+      "url": "/models/atlas/enhanced/parts/viscera-408f7e8ba786.glb",
+      "materialSlots": 1
+    },
+    "viscera-d81394c12f3a": {
+      "triangles": 2265,
+      "bytes": 56924,
+      "sha256": "e85e85eed075d666307689b6555979299fd04d68a7c4f0e66cd650e55e84b842",
+      "sourceTriangles": 2265,
+      "sourceName": "Superior lobe of left lung",
+      "url": "/models/atlas/enhanced/parts/viscera-d81394c12f3a.glb",
+      "materialSlots": 6
+    },
+    "viscera-a9ef8fd56ad9": {
+      "triangles": 1910,
+      "bytes": 48192,
+      "sha256": "7a19c70222775da42f7f8005c6b32cc3e4fbc374a0271facef6a5485c016dbf6",
+      "sourceTriangles": 1910,
+      "sourceName": "Superior lobe of right lung",
+      "url": "/models/atlas/enhanced/parts/viscera-a9ef8fd56ad9.glb",
+      "materialSlots": 4
+    },
+    "viscera-d6b54aa22bb1": {
+      "triangles": 511,
+      "bytes": 13600,
+      "sha256": "22d382037108304e01a9723fa3264521df52cc772d8fc622d7363915d816a378",
+      "sourceTriangles": 511,
+      "sourceName": "Transverse colon",
+      "url": "/models/atlas/enhanced/parts/viscera-d6b54aa22bb1.glb",
+      "materialSlots": 1
+    }
+  },
+  "unavailable": []
+}

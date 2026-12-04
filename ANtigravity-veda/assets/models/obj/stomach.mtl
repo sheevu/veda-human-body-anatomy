@@ -1,0 +1,8 @@
+# Wavefront Material File for stomach
+newmtl stomach_mat
+Ka 0.176 0.124 0.096
+Kd 0.880 0.620 0.480
+Ks 0.25 0.25 0.25
+Ns 30.0
+d 1
+illum 2

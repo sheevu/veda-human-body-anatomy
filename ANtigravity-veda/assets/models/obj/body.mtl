@@ -1,0 +1,8 @@
+# Wavefront Material File for body
+newmtl body_mat
+Ka 0.060 0.120 0.180
+Kd 0.300 0.600 0.900
+Ks 0.25 0.25 0.25
+Ns 30.0
+d 0.2
+illum 2

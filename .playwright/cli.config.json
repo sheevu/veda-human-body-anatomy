@@ -1,0 +1,1 @@
+{"browser":{"browserName":"chromium","launchOptions":{"executablePath":"C:/Users/sheev/AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe","args":["--use-angle=swiftshader","--enable-webgl"]}},"contextOptions":{"viewport":{"width":1440,"height":1000}}}

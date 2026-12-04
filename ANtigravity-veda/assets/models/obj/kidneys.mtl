@@ -1,0 +1,8 @@
+# Wavefront Material File for kidneys
+newmtl kidneys_mat
+Ka 0.130 0.044 0.050
+Kd 0.650 0.220 0.250
+Ks 0.25 0.25 0.25
+Ns 30.0
+d 1
+illum 2

@@ -1,0 +1,8 @@
+# Wavefront Material File for liver
+newmtl liver_mat
+Ka 0.110 0.036 0.030
+Kd 0.550 0.180 0.150
+Ks 0.25 0.25 0.25
+Ns 30.0
+d 1
+illum 2

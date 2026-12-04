@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>ANTIGRAVITY VEDA 3D - Interactive Human Anatomy & Medical Visualization</title>
+  <link rel="stylesheet" href="/src/styles/app.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- WebGL 3D Canvas Container -->
+  <div id="canvas-container"></div>
+
+  <!-- Loading Screen Overlay -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="spinner"></div>
+    <div id="loading-text" class="loading-text">Initializing Antigravity Veda 3D...</div>
+    <div class="progress-bar-container">
+      <div id="loading-progress-bar" class="progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- UI Overlay -->
+  <div class="ui-layer">
+    
+    <!-- Top Navigation Bar -->
+    <header class="header-bar glass-panel interactive">
+      <div class="brand-section">
+        <div class="brand-logo">V</div>
+        <div>
+          <span class="brand-title">ANTIGRAVITY VEDA 3D</span>
+          <span class="brand-badge">BIO-SIM v2.0</span>
+        </div>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" class="search-input" placeholder="Search organs or landmarks (e.g. Heart, Liver, Cortex)..." autocomplete="off">
+        </div>
+        <div id="search-results" class="search-results glass-panel"></div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button id="btn-toggle-sidebar" class="btn-toggle" title="Toggle Organ Explorer">☰ Organs</button>
+        <button id="btn-toggle-hotspots" class="btn-toggle active" title="Toggle 3D Landmark Annotation Pins">📍 Landmarks</button>
+        <button id="btn-ghost-mode" class="btn-toggle active" title="Toggle Semi-Transparent Ghost Mode for Outer Layers">👻 Ghost Mode</button>
+        <button id="btn-slice-mode" class="btn-toggle" title="Toggle 3D Cross-Section & Slice Plane Controls">✂ Slice</button>
+        <button id="btn-wireframe" class="btn-toggle" title="Toggle Wireframe Shading">🕸 Wireframe</button>
+        <button id="btn-auto-narrate" class="btn-toggle active" title="Toggle Automatic Voice Speech on Organ Selection">🔊 Voice</button>
+        <button id="btn-take-snapshot" class="btn-toggle" title="Capture & Export High-Res PNG Viewport Snapshot">📷 Snapshot</button>
+        <button id="btn-reset-view" class="btn-primary" title="Clear highlights, opacities, slicing, and reset camera">⟲ Reset All</button>
+      </div>
+    </header>
+
+    <!-- Main Workspace (Sidebar + Medical Card Overlay) -->
+    <div class="main-content">
+      
+      <!-- Left Sidebar: Organ Tree & Explorer -->
+      <aside id="left-sidebar" class="left-sidebar glass-panel interactive">
+        <div class="sidebar-header">
+          <div class="sidebar-title">
+            <span>Anatomical Systems</span>
+            <span style="font-size: 11px; opacity: 0.6;">BodyParts3D</span>
+          </div>
+        </div>
+
+        <!-- System Filter Pills -->
+        <div id="system-filters" class="system-filters"></div>
+
+        <!-- Scrollable Organ Tree List -->
+        <div id="organ-list-container" class="organ-list-container"></div>
+
+        <!-- BodyParts3D Micro-Anatomy Explorer -->
+        <div class="bp3d-section">
+          <label style="font-size: 11px; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">Load BP3D Micro-Structures:</label>
+          <select id="bp3d-select" class="bp3d-dropdown"></select>
+        </div>
+      </aside>
+
+      <!-- Right Floating Medical & Anatomy Card -->
+      <section id="medical-card" class="medical-card glass-panel interactive">
+        <div class="card-header">
+          <div class="card-title-row">
+            <h2 id="card-organ-name" class="card-organ-name">Organ Name</h2>
+            <button id="btn-close-card" class="btn-close" title="Close Panel">✕</button>
+          </div>
+          <div class="card-subtitles">
+            <span id="card-latin" class="card-latin">Latin Terminology</span>
+            <span id="card-sanskrit" class="card-sanskrit">Veda / Sanskrit Correlation</span>
+          </div>
+          <div id="card-system-badge" class="card-system-badge">System Classification</div>
+        </div>
+
+        <!-- Audio Speech Narration Bar -->
+        <div class="audio-narration-bar">
+          <div class="audio-controls">
+            <button id="btn-play-audio" class="btn-audio" title="Play Narration">▶</button>
+            <span style="font-size: 12px; font-weight: 600; color: #fff;">Audio Narration</span>
+          </div>
+          <div id="audio-equalizer" class="audio-equalizer">
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+          </div>
+        </div>
+
+        <!-- Card Tabs -->
+        <div class="card-tabs">
+          <div class="card-tab active" data-tab="overview">Overview</div>
+          <div class="card-tab" data-tab="physiology">Physiology</div>
+          <div class="card-tab" data-tab="clinical">Clinical</div>
+          <div class="card-tab" data-tab="veda">Veda</div>
+          <div class="card-tab" data-tab="textures">Textures</div>
+        </div>
+
+        <!-- Card Scrollable Content Body -->
+        <div class="card-body">
+          
+          <!-- Tab 1: Overview -->
+          <div id="tab-overview" class="tab-pane active">
+            <div class="section-label">Summary</div>
+            <p id="overview-summary"></p>
+            
+            <div class="section-label">Internal Chambers & Structure</div>
+            <ul id="overview-chambers" class="bullet-list"></ul>
+          </div>
+
+          <!-- Tab 2: Physiology -->
+          <div id="tab-physiology" class="tab-pane">
+            <div class="section-label">Primary Physiological Functions</div>
+            <ul id="functions-list" class="bullet-list"></ul>
+          </div>
+
+          <!-- Tab 3: Clinical & Anatomy -->
+          <div id="tab-clinical" class="tab-pane">
+            <div class="section-label">Pathological Conditions</div>
+            <ul id="pathology-list" class="bullet-list"></ul>
+
+            <div class="section-label">Vascular Perfusion & Drainage</div>
+            <p id="blood-supply-text"></p>
+
+            <div class="section-label">Autonomic Innervation</div>
+            <p id="innervation-text"></p>
+          </div>
+
+          <!-- Tab 4: Veda / Ayurvedic Correlation -->
+          <div id="tab-veda" class="tab-pane">
+            <div class="section-label">Classical Ayurvedic Perspective</div>
+            <div id="veda-text" class="veda-box"></div>
+          </div>
+
+          <!-- Tab 5: Dynamic Texture Mapping Studio -->
+          <div id="tab-textures" class="tab-pane">
+            <div class="texture-studio">
+              <div class="section-label">Upload Medical Scan / Texture</div>
+              <div id="drop-zone" class="drop-zone">
+                <span style="font-size: 20px;">📁</span>
+                <div style="font-size: 12px; margin-top: 4px; color: var(--text-main);">Click or drag & drop image</div>
+                <div style="font-size: 10px; color: var(--text-muted);">CT / MRI scan, texture, or photo</div>
+                <input type="file" id="texture-file-input" class="file-input" accept="image/*">
+              </div>
+
+              <div class="slider-header" style="margin-top: 6px;">
+                <span>Texture Tiling / Repeat:</span>
+                <span id="val-texture-repeat" style="color: var(--accent-cyan);">1x</span>
+              </div>
+              <input type="range" id="slider-texture-repeat" class="slider-input" min="1" max="8" step="1" value="1">
+
+              <div class="section-label" style="margin-top: 10px;">Pre-Scanned References</div>
+              <div id="ref-gallery" class="ref-gallery-grid"></div>
+
+              <button id="btn-reset-texture" class="btn-toggle" style="margin-top: 10px; justify-content: center; width: 100%;">Restore Default Texture</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Footer Action Buttons -->
+        <div class="card-footer">
+          <button id="btn-focus-organ" class="btn-primary" style="flex: 1; justify-content: center;">Focus Camera</button>
+          <button id="btn-isolate-organ" class="btn-toggle" style="flex: 1; justify-content: center;">Isolate Organ</button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Bottom Control Bar & Slicing Drawer -->
+    <footer class="bottom-dock">
+      
+      <!-- Slicing Planes Slider Drawer -->
+      <div id="slice-drawer" class="slice-drawer glass-panel interactive">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+          <span style="font-size: 13px; font-weight: 700; color: var(--accent-cyan);">✂ 3D Cross-Section & Slice Plane Studio</span>
+          <label style="font-size: 11px; display: flex; align-items: center; gap: 6px; cursor: pointer; color: var(--text-muted);">
+            <input type="checkbox" id="toggle-clip-helpers"> Show Slice Plane Gizmos
+          </label>
+        </div>
+
+        <div class="slice-slider-grid">
+          <!-- Sagittal Plane (X) -->
+          <div class="slice-slider-group">
+            <div class="slider-header">
+              <label><input type="checkbox" id="toggle-clip-x"> Sagittal Slice (X)</label>
+              <button id="btn-invert-x" class="pill-filter" style="padding: 2px 6px;">Invert</button>
+            </div>
+            <input type="range" id="slider-clip-x" class="slider-input" min="-1.5" max="1.5" step="0.01" value="0.2">
+          </div>
+
+          <!-- Axial Plane (Y) -->
+          <div class="slice-slider-group">
+            <div class="slider-header">
+              <label><input type="checkbox" id="toggle-clip-y"> Axial / Height Slice (Y)</label>
+              <button id="btn-invert-y" class="pill-filter" style="padding: 2px 6px;">Invert</button>
+            </div>
+            <input type="range" id="slider-clip-y" class="slider-input" min="0" max="2.2" step="0.01" value="1.2">
+          </div>
+
+          <!-- Coronal Plane (Z) -->
+          <div class="slice-slider-group">
+            <div class="slider-header">
+              <label><input type="checkbox" id="toggle-clip-z"> Coronal Slice (Z)</label>
+              <button id="btn-invert-z" class="pill-filter" style="padding: 2px 6px;">Invert</button>
+            </div>
+            <input type="range" id="slider-clip-z" class="slider-input" min="-1.5" max="1.5" step="0.01" value="0.1">
+          </div>
+        </div>
+      </div>
+
+      <!-- Dock Bar -->
+      <div class="bottom-control-bar glass-panel interactive">
+        
+        <div class="dock-left">
+          <div class="telemetry-tag">FPS: <span id="stat-fps" class="telemetry-val">60</span></div>
+          <div class="telemetry-tag">Triangles: <span id="stat-triangles" class="telemetry-val">--</span></div>
+          <div class="telemetry-tag">Draw Calls: <span id="stat-calls" class="telemetry-val">--</span></div>
+        </div>
+
+        <div class="dock-center">
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-muted);">
+            <span>Outer Layer Opacity:</span>
+            <input type="range" id="slider-outer-opacity" class="slider-input" style="width: 120px;" min="0.0" max="1.0" step="0.05" value="0.2">
+            <span id="val-outer-opacity" class="telemetry-val" style="width: 32px;">20%</span>
+          </div>
+        </div>
+
+        <div class="dock-right">
+          <span style="font-size: 11px; color: var(--text-muted); font-family: var(--font-mono);">Orbit: Left Drag • Pan: Right Drag / 2-Finger • Zoom: Wheel / Pinch</span>
+        </div>
+
+      </div>
+
+    </footer>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

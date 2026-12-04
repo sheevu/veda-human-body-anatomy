@@ -1,0 +1,8 @@
+# Wavefront Material File for intestines
+newmtl intestines_mat
+Ka 0.170 0.110 0.090
+Kd 0.850 0.550 0.450
+Ks 0.25 0.25 0.25
+Ns 30.0
+d 1
+illum 2

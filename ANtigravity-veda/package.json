@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-veda",
+  "version": "1.0.0",
+  "description": "Interactive 3D Human Anatomy Web Application powered by Three.js, BodyParts3D OBJ assets, and Veda Medical Intelligence",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}

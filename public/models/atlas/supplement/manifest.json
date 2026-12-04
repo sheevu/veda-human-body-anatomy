@@ -1,0 +1,1214 @@
+{
+  "source": "BodyParts3D supplied OBJ collection",
+  "license": "CC-BY-SA-2.1-JP",
+  "registration": {
+    "matchedBones": 107,
+    "scale": 1.0160250812209057,
+    "offset": [
+      -0.0008229570663043621,
+      -0.004050553341818475,
+      -0.027352311567117496
+    ],
+    "rmsResidual": 0.03948154928748431,
+    "note": "Generic reference registration, not patient-specific anatomy"
+  },
+  "parts": [
+    {
+      "id": "intestines-fj2574",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2574",
+      "system": "viscera",
+      "center": [
+        -0.15115480746365428,
+        0.4078362198501423,
+        0.10650055706598208
+      ],
+      "size": [
+        0.13237349097316417,
+        0.11158823613483082,
+        0.1431519666329069
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2574.glb",
+      "triangles": 380,
+      "bytes": 10292,
+      "sha256": "f00243b5347c01b12dddc8b56fc4fc7c2cca8f1edbb548ea6d29be35fd142b6b",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2575",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2575",
+      "system": "viscera",
+      "center": [
+        0.22977161748770009,
+        0.2695944154183965,
+        0.09798722299661583
+      ],
+      "size": [
+        0.1167362744485165,
+        0.16481105077169578,
+        0.06243959172578907
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2575.glb",
+      "triangles": 276,
+      "bytes": 7772,
+      "sha256": "69f81f38ac4bac6d20d5846b660430ec8f30e8ea97e43e96e47480f0dfd46cc6",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2576",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2576",
+      "system": "viscera",
+      "center": [
+        0.18801949294300913,
+        0.21651116222458971,
+        0.1062891068524706
+      ],
+      "size": [
+        0.08851074697530523,
+        0.06664067510312596,
+        0.07041016772930367
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2576.glb",
+      "triangles": 172,
+      "bytes": 5320,
+      "sha256": "2322c1221357bd381fc67d30d950ff366973bc632715f7446fc91320390ecb28",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2577",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2577",
+      "system": "viscera",
+      "center": [
+        0.13888675569906322,
+        0.2344217481836289,
+        0.12351313569404831
+      ],
+      "size": [
+        0.16039235436434987,
+        0.08740573139105373,
+        0.09701447651564478
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2577.glb",
+      "triangles": 314,
+      "bytes": 8944,
+      "sha256": "11c7180232689a0accc43fc7ad84e64e525461b4df231fea2c65e5b2c557985f",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2578",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2578",
+      "system": "viscera",
+      "center": [
+        0.05152976083960921,
+        0.2593442211211796,
+        0.14795918957474727
+      ],
+      "size": [
+        0.14156682408432109,
+        0.09840441212055409,
+        0.06657287336630109
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2578.glb",
+      "triangles": 292,
+      "bytes": 8372,
+      "sha256": "be2c25a7da2c7b8636b56ce425c823e7023e64be8379fc0b81e563712fca107b",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2579",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2579",
+      "system": "viscera",
+      "center": [
+        -0.02459374648629805,
+        0.2776508621495142,
+        0.13933307488794044
+      ],
+      "size": [
+        0.12551124051337248,
+        0.09415837137330482,
+        0.07827078101751096
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2579.glb",
+      "triangles": 280,
+      "bytes": 7960,
+      "sha256": "d83ae10c795115787d7a11987ac775f64f4dc644ac52e09bf1885dd9d960b48c",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2580",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2580",
+      "system": "viscera",
+      "center": [
+        -0.10044853403997585,
+        0.2677532713009117,
+        0.12299434055168104
+      ],
+      "size": [
+        0.14122967607603296,
+        0.1307632212342774,
+        0.09891481808863149
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2580.glb",
+      "triangles": 344,
+      "bytes": 9356,
+      "sha256": "ad65988eb735e73c89709c8e733c4a616b7c33efd9b15abfb42f1e0ec6c253c3",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2581",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2581",
+      "system": "viscera",
+      "center": [
+        -0.10889603325745095,
+        0.2298753319753954,
+        0.10571956796100125
+      ],
+      "size": [
+        0.11343524729664267,
+        0.07075696328802514,
+        0.06998163149801415
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2581.glb",
+      "triangles": 198,
+      "bytes": 6212,
+      "sha256": "f798ff2fc1943d326b830b713ca797fb081c631c3dfe09bc2b18516bedcf78b1",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2582",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2582",
+      "system": "viscera",
+      "center": [
+        -0.07802361374226718,
+        0.20503743912324934,
+        0.10812878824213051
+      ],
+      "size": [
+        0.07752841975799435,
+        0.11032788100664503,
+        0.06315572606029819
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2582.glb",
+      "triangles": 212,
+      "bytes": 6284,
+      "sha256": "9a45b31e8ccc0022b1b342af184099b1a39d7e39fc26ef5305651409eade453f",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2583",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2583",
+      "system": "viscera",
+      "center": [
+        -0.04681056392161887,
+        0.1900196125449859,
+        0.10680930019055285
+      ],
+      "size": [
+        0.0999318338898096,
+        0.09559064004232304,
+        0.06452032205671145
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2583.glb",
+      "triangles": 198,
+      "bytes": 5828,
+      "sha256": "9c04067bc64cd48452072275e82a37d6b063d33ccacad545bc9d4ea1136a8866",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2584",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2584",
+      "system": "viscera",
+      "center": [
+        -0.022747050254626762,
+        0.1875610251997662,
+        0.10702920411046415
+      ],
+      "size": [
+        0.06848719891306605,
+        0.09909258254076361,
+        0.06609357187520622
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2584.glb",
+      "triangles": 228,
+      "bytes": 6524,
+      "sha256": "b36cc605e5fd70fdf223024c2d801c2a38e5494a8d570e450d839e3377609d33",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2585",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2585",
+      "system": "viscera",
+      "center": [
+        -0.15643226492378887,
+        0.3883680008432095,
+        0.09014350636585648
+      ],
+      "size": [
+        0.10404535744517672,
+        0.0785216388394816,
+        0.1053290301757476
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2585.glb",
+      "triangles": 288,
+      "bytes": 8252,
+      "sha256": "b75fab3d115042c83f27e7a1f22965cc4b5db381a328248287178d3ab207ebe3",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2586",
+      "name": "Middle part of ileum",
+      "sourceName": "FJ2586",
+      "system": "viscera",
+      "center": [
+        0.003750897850896797,
+        0.19966630255021112,
+        0.10056984105710584
+      ],
+      "size": [
+        0.11936286038656682,
+        0.12264336094980965,
+        0.07394859238055358
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2586.glb",
+      "triangles": 264,
+      "bytes": 7604,
+      "sha256": "f202751118316363e4b34efab53836c75da515e87f778413dcb4184a934dcde6",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2587",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2587",
+      "system": "viscera",
+      "center": [
+        0.04242052617576565,
+        0.20095909581898436,
+        0.10456782037381449
+      ],
+      "size": [
+        0.07515328116962716,
+        0.12601813217029703,
+        0.061717778565606826
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2587.glb",
+      "triangles": 228,
+      "bytes": 6548,
+      "sha256": "21fd5a1db1f583d4b2c3f5f075b6f6422f9bcc903d0cf6c466431ee54767bfba",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2588",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2588",
+      "system": "viscera",
+      "center": [
+        0.08832462751487598,
+        0.17356530119985597,
+        0.11277103463359833
+      ],
+      "size": [
+        0.145047359399714,
+        0.07839205836275795,
+        0.06974475563319336
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2588.glb",
+      "triangles": 266,
+      "bytes": 7604,
+      "sha256": "b7d57c4a5bc83546fe9739e806ee8fb7f9aa8a118b57a33e04137c259ae166d5",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2589",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2589",
+      "system": "viscera",
+      "center": [
+        0.07878958259722998,
+        0.12649738712173664,
+        0.08054046157764191
+      ],
+      "size": [
+        0.16326822817913406,
+        0.106332741102773,
+        0.10142126674871006
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2589.glb",
+      "triangles": 326,
+      "bytes": 8948,
+      "sha256": "3311849553d6c420d81049e2ca82a467cec898f3ea12fce91cc3c3020fa18873",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2590",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2590",
+      "system": "viscera",
+      "center": [
+        0.01245934878786948,
+        0.10068669422321783,
+        0.06119761770493616
+      ],
+      "size": [
+        0.07631546077570853,
+        0.10498238519194925,
+        0.06547608562606472
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2590.glb",
+      "triangles": 184,
+      "bytes": 5540,
+      "sha256": "60583442de870f17aecdae2252bf13558144b5ade9b8066977111bb68c2c3891",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2591",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2591",
+      "system": "viscera",
+      "center": [
+        -0.011723377785035387,
+        0.109489046102222,
+        0.06323467055279289
+      ],
+      "size": [
+        0.0833567878405341,
+        0.12114329054396658,
+        0.06274407573110496
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2591.glb",
+      "triangles": 226,
+      "bytes": 6548,
+      "sha256": "2528298adee15a8b8e48d71c570e33bf328eaa2d243634663b4b9b77d136c214",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2592",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2592",
+      "system": "viscera",
+      "center": [
+        -0.06361310372399957,
+        0.11598785978544601,
+        0.06619086499762207
+      ],
+      "size": [
+        0.11915538528380559,
+        0.11033355983231823,
+        0.060254469951716044
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2592.glb",
+      "triangles": 236,
+      "bytes": 6936,
+      "sha256": "82c8771d76fb24610b69953d608b8a16b014e400fc4e7cac84650b5f7e183ae0",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2593",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2593",
+      "system": "viscera",
+      "center": [
+        -0.0959444629956219,
+        0.11875095264668489,
+        0.06495032122718247
+      ],
+      "size": [
+        0.06827582197038772,
+        0.09506904850852581,
+        0.060288327798721855
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2593.glb",
+      "triangles": 262,
+      "bytes": 7360,
+      "sha256": "ce72d432b0b01610ffaab8eefc1013d3c4ff83c813a5354a0337cd96a31979a5",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2594",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2594",
+      "system": "viscera",
+      "center": [
+        -0.10417542875151017,
+        0.15998817548630728,
+        0.061802391128423
+      ],
+      "size": [
+        0.08120441611224655,
+        0.08441729240196683,
+        0.056992393305855996
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2594.glb",
+      "triangles": 220,
+      "bytes": 6352,
+      "sha256": "e204e6420bdf84c5c1a93938310aab9fb23c99ec4f7d1d8d48f2ff320b9bda4c",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2595",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2595",
+      "system": "viscera",
+      "center": [
+        -0.12280607743724997,
+        0.15532336436707,
+        0.06330092351897959
+      ],
+      "size": [
+        0.09441185350107888,
+        0.08988978740898936,
+        0.060310871015787984
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2595.glb",
+      "triangles": 258,
+      "bytes": 7440,
+      "sha256": "13aeab6c9d87e9d1be43c613aa9f88a308a3e298dc39d519cbd154ba6c9009a3",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2596",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2596",
+      "system": "viscera",
+      "center": [
+        -0.12087912443543414,
+        0.3531656488378777,
+        0.12044839824033012
+      ],
+      "size": [
+        0.07813769967382407,
+        0.09866667061527762,
+        0.08392095443385247
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2596.glb",
+      "triangles": 226,
+      "bytes": 6956,
+      "sha256": "cc849def0732e30ec0a3e03a8b92bffdab3733659318ad9890f8ad738b292ecd",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2597",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2597",
+      "system": "viscera",
+      "center": [
+        -0.1674099296961579,
+        0.15383473765538647,
+        0.0602488666248611
+      ],
+      "size": [
+        0.10914150118713345,
+        0.08477523050500153,
+        0.06692246531645259
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2597.glb",
+      "triangles": 202,
+      "bytes": 5976,
+      "sha256": "678017508c86a79b2d71a41b52917bad4dbf00bf4c63fdc3c09a6bc4cf5f6d41",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2598",
+      "name": "Distal part of ileum",
+      "sourceName": "FJ2598",
+      "system": "viscera",
+      "center": [
+        -0.1926746110349498,
+        0.2154143744843533,
+        0.059403044260111816
+      ],
+      "size": [
+        0.06324395220991341,
+        0.11765563115252206,
+        0.06505038880761176
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2598.glb",
+      "triangles": 246,
+      "bytes": 7052,
+      "sha256": "a54380211075c1dd3dc4c3dca7c1034e930bd66035b8293c63e0975d6c136818",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2600",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2600",
+      "system": "viscera",
+      "center": [
+        -0.07891027417724553,
+        0.3534687776688852,
+        0.1484723058914414
+      ],
+      "size": [
+        0.1238464707188186,
+        0.09851162146583808,
+        0.08086751009937064
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2600.glb",
+      "triangles": 256,
+      "bytes": 7340,
+      "sha256": "86889b76d3a1930775594a283806a0e5105572e7914a420de21baa5deb0a24b2",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2601",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2601",
+      "system": "viscera",
+      "center": [
+        -0.006881111430026031,
+        0.34286486136648187,
+        0.16016597593409967
+      ],
+      "size": [
+        0.11091043387361539,
+        0.0832582957077655,
+        0.06306830656205703
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2601.glb",
+      "triangles": 208,
+      "bytes": 6500,
+      "sha256": "5046ffc3ccc0c4eca94522f9a679fac20ea300a0d6ad1f65c9f53552487b4a23",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2602",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2602",
+      "system": "viscera",
+      "center": [
+        0.04779053646182289,
+        0.33603753622234755,
+        0.16086238495367594
+      ],
+      "size": [
+        0.10828335050055111,
+        0.0737089201243028,
+        0.06902862129868426
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2602.glb",
+      "triangles": 270,
+      "bytes": 7576,
+      "sha256": "9bd7c9849c28080e96325609d9e8f573c29bf7aab940c414438be56abefb22d3",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2603",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2603",
+      "system": "viscera",
+      "center": [
+        0.10750880239010122,
+        0.3318393352792539,
+        0.14767017176510938
+      ],
+      "size": [
+        0.128247232577282,
+        0.06790653697135834,
+        0.07950003166871421
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2603.glb",
+      "triangles": 294,
+      "bytes": 8224,
+      "sha256": "8b6605ee9f972ca0dff45ef8200e70dc3ac33daa8413e3e48b8ac58225fe777e",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2604",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2604",
+      "system": "viscera",
+      "center": [
+        0.14901027884217885,
+        0.3205939698042246,
+        0.1379402568487879
+      ],
+      "size": [
+        0.08153062055022707,
+        0.088739394996111,
+        0.06341789851220846
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2604.glb",
+      "triangles": 198,
+      "bytes": 6112,
+      "sha256": "0df0a9d2a90f3c351c25d0856142b12f1d5f5fb9a5cb7160047bac26129c8216",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2605",
+      "name": "Proximal part of ileum",
+      "sourceName": "FJ2605",
+      "system": "viscera",
+      "center": [
+        0.1983482712170837,
+        0.3130308065213516,
+        0.11345331112110164
+      ],
+      "size": [
+        0.1765435906552305,
+        0.08198124827381326,
+        0.10236014441596705
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2605.glb",
+      "triangles": 332,
+      "bytes": 9232,
+      "sha256": "98960881d9ddb0630c709cbf92eae0bffdb5ca64e764596cb1b2a9e957539cb1",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2606",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2606",
+      "system": "viscera",
+      "center": [
+        0.16021209320952448,
+        0.620411615230237,
+        0.07099379634279598
+      ],
+      "size": [
+        0.21922160578005673,
+        0.08687863311720989,
+        0.06331359311187103
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2606.glb",
+      "triangles": 320,
+      "bytes": 9808,
+      "sha256": "be19b06008ba373f1076f21f2f290adc6aaec0ca853ed4c4320744206f878fd9",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2607",
+      "name": "Middle part of jejunum",
+      "sourceName": "FJ2607",
+      "system": "viscera",
+      "center": [
+        0.2346787305466675,
+        0.46372765233932023,
+        0.10201200464964544
+      ],
+      "size": [
+        0.13285535223795267,
+        0.08387573893550032,
+        0.09623066950853064
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2607.glb",
+      "triangles": 240,
+      "bytes": 6932,
+      "sha256": "198c5b0f2c034b9e9a2d0a721000d8881bb7f930c317ddb1c2409c3c50acd2e9",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2608",
+      "name": "Middle part of jejunum",
+      "sourceName": "FJ2608",
+      "system": "viscera",
+      "center": [
+        0.25493099317845075,
+        0.43610403736605585,
+        0.08765111495038924
+      ],
+      "size": [
+        0.09336583102064788,
+        0.14316044185001003,
+        0.07026639018839717
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2608.glb",
+      "triangles": 262,
+      "bytes": 7336,
+      "sha256": "060b8fa87448f6d8628bbadae373c4f56d80fee1faa0c0a27abb051e096d5c5d",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2609",
+      "name": "Middle part of jejunum",
+      "sourceName": "FJ2609",
+      "system": "viscera",
+      "center": [
+        0.20867619444070182,
+        0.3792638968182095,
+        0.11319253686490635
+      ],
+      "size": [
+        0.10313691742309966,
+        0.07615907527382598,
+        0.10614667351916424
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2609.glb",
+      "triangles": 192,
+      "bytes": 5656,
+      "sha256": "79ded02f3ac77e91acbeb472479505bfb70cd11f99c9d22d05d5e151f5f26359",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2610",
+      "name": "Middle part of jejunum",
+      "sourceName": "FJ2610",
+      "system": "viscera",
+      "center": [
+        0.13419688461047288,
+        0.390919514426717,
+        0.14493811884874305
+      ],
+      "size": [
+        0.1597647580846539,
+        0.09697782227720897,
+        0.09810278903877807
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2610.glb",
+      "triangles": 296,
+      "bytes": 8300,
+      "sha256": "124ee84750ae8b7b624cb2e433349dc0954679ac181942daeea01da4da54d984",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2611",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2611",
+      "system": "viscera",
+      "center": [
+        0.06331357400526261,
+        0.3977256730387968,
+        0.17071495390025604
+      ],
+      "size": [
+        0.1348567057209376,
+        0.08605520339460354,
+        0.06888480073637115
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2611.glb",
+      "triangles": 226,
+      "bytes": 6668,
+      "sha256": "3accf41a49f94d71e6e7d016200dd7265a2a3fc052499b5f47ad1f6ca97926d1",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2612",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2612",
+      "system": "viscera",
+      "center": [
+        -0.012258789945707602,
+        0.4285831211044786,
+        0.17036817985223787
+      ],
+      "size": [
+        0.14936802749883132,
+        0.08075754738406332,
+        0.06963479291788605
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2612.glb",
+      "triangles": 248,
+      "bytes": 7196,
+      "sha256": "750d9f057ca9e3c35a73d39600405392f044a038f991fb811ebefaffde158ae4",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2613",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2613",
+      "system": "viscera",
+      "center": [
+        0.020235563487231333,
+        0.4115156686722753,
+        0.17299308795543017
+      ],
+      "size": [
+        0.08132923196818759,
+        0.10120131980739216,
+        0.06450905044817834
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2613.glb",
+      "triangles": 176,
+      "bytes": 5296,
+      "sha256": "49ae01738543705f97caa0133213e4d9563e7266b3b957650d52afebedf38d20",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2614",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2614",
+      "system": "viscera",
+      "center": [
+        -0.030756065548846898,
+        0.44924836772906024,
+        0.16892459655327996
+      ],
+      "size": [
+        0.11685301572420359,
+        0.09013793488234323,
+        0.0709373950673674
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2614.glb",
+      "triangles": 232,
+      "bytes": 6668,
+      "sha256": "2613e023e35c1b001e27624f88162a8bea50ad1986583a91ffbe012ddcd863b0",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2615",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2615",
+      "system": "viscera",
+      "center": [
+        -0.0020739478539763857,
+        0.4992075784601304,
+        0.16682833549456969
+      ],
+      "size": [
+        0.0750718275305064,
+        0.10692764111344172,
+        0.07207926924173608
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2615.glb",
+      "triangles": 264,
+      "bytes": 7700,
+      "sha256": "2ab927003c7f6fb2014e40ed8cd0234324b524fffad33cc12b8d9fc134be87c6",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2616",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2616",
+      "system": "viscera",
+      "center": [
+        -0.05318114717683036,
+        0.5699843315951982,
+        0.15461167572239917
+      ],
+      "size": [
+        0.17549249164881897,
+        0.14888108433038638,
+        0.07653964263674011
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2616.glb",
+      "triangles": 444,
+      "bytes": 11924,
+      "sha256": "08ee96ea1d6adbe37281141d7b9238d508bfdb17a5afc094537fae7dea20bda4",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2617",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2617",
+      "system": "viscera",
+      "center": [
+        0.21068998884060747,
+        0.6061733365398327,
+        0.11062964411934918
+      ],
+      "size": [
+        0.11744535327234085,
+        0.08095768296763517,
+        0.08823750726654331
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2617.glb",
+      "triangles": 234,
+      "bytes": 7048,
+      "sha256": "981b9501fa060362d006819de81862f31c1c884ff44989d588808b9c0e9933f0",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2618",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2618",
+      "system": "viscera",
+      "center": [
+        -0.08285121517529676,
+        0.5430924247056376,
+        0.15675726082379324
+      ],
+      "size": [
+        0.11354097778107425,
+        0.11210414884295478,
+        0.06892145497480688
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2618.glb",
+      "triangles": 222,
+      "bytes": 6476,
+      "sha256": "4afdb7336ea550ca09d63cb964b4bcbc8e30d994ddbc0e5a062f200ed9337ab2",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2619",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2619",
+      "system": "viscera",
+      "center": [
+        -0.11569260616236939,
+        0.5219422407856946,
+        0.1523631619056793
+      ],
+      "size": [
+        0.16273279417165384,
+        0.08124541013507458,
+        0.07963821642676079
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2619.glb",
+      "triangles": 260,
+      "bytes": 7528,
+      "sha256": "3eff8bf487726f53e76596b2ad0f16b123cee404bf3380394dcf4c3891624e72",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2620",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2620",
+      "system": "viscera",
+      "center": [
+        -0.17872664617405776,
+        0.5737849286983585,
+        0.10888581442362694
+      ],
+      "size": [
+        0.09424241369112671,
+        0.11658147267216501,
+        0.12105311767570204
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2620.glb",
+      "triangles": 284,
+      "bytes": 8104,
+      "sha256": "2b243a3e5516c28690a0992719075c12732f1c0b92ffe943b6bd02497b02a5ec",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2621",
+      "name": "Distal part of jejunum",
+      "sourceName": "FJ2621",
+      "system": "viscera",
+      "center": [
+        -0.16381344227900557,
+        0.5179724835117252,
+        0.10097020902241433
+      ],
+      "size": [
+        0.1612590636220106,
+        0.22476671554376904,
+        0.16234964552434283
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2621.glb",
+      "triangles": 500,
+      "bytes": 13680,
+      "sha256": "e0c131369581edaf302c97659c6f34d1d7389626db702c8135e636fc316aa27b",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2622",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2622",
+      "system": "viscera",
+      "center": [
+        0.21729131178044275,
+        0.577230255025694,
+        0.11075087844318955
+      ],
+      "size": [
+        0.10709881253501016,
+        0.05786929863688439,
+        0.0881980996580842
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2622.glb",
+      "triangles": 160,
+      "bytes": 5296,
+      "sha256": "20df3ad1d4e4f4863061ffe85e545a964fa388b74f6158789498b995ef23e46c",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2623",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2623",
+      "system": "viscera",
+      "center": [
+        0.16991946221994192,
+        0.551663493502681,
+        0.1301642021352819
+      ],
+      "size": [
+        0.22510805813920223,
+        0.10996133862228741,
+        0.12873897801024023
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2623.glb",
+      "triangles": 386,
+      "bytes": 10576,
+      "sha256": "aa26c5c01d177d663d37d258d40bc07214e97df8e7e45f555dca90057b2b8a56",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2624",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2624",
+      "system": "viscera",
+      "center": [
+        0.0841210374683943,
+        0.5381963305044395,
+        0.16400890610136876
+      ],
+      "size": [
+        0.06292140996917095,
+        0.0815498296082805,
+        0.07503970129511683
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2624.glb",
+      "triangles": 172,
+      "bytes": 5320,
+      "sha256": "dc9f2e481320a133741807d380deacfc32a8b4a4531f287a9c68082dca9479dd",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2625",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2625",
+      "system": "viscera",
+      "center": [
+        0.08318892626174645,
+        0.5457313577873864,
+        0.16572311555863678
+      ],
+      "size": [
+        0.07627488621159499,
+        0.08912004840183818,
+        0.07752646766166915
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2625.glb",
+      "triangles": 152,
+      "bytes": 4716,
+      "sha256": "3861cec336c52a0ce9e8e33d6065a7977f44a5a8ab34a108dd457fde127b322d",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2626",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2626",
+      "system": "viscera",
+      "center": [
+        0.08492897679578139,
+        0.4916303041558878,
+        0.15565204088786036
+      ],
+      "size": [
+        0.11897174740135633,
+        0.10866157588564263,
+        0.10011025391423552
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2626.glb",
+      "triangles": 330,
+      "bytes": 9472,
+      "sha256": "9f4e3fcb7e3080f2094f77a4ac10c0aff80a971b445ad32f586f9da651c24a4b",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2627",
+      "name": "Proximal part of jejunum",
+      "sourceName": "FJ2627",
+      "system": "viscera",
+      "center": [
+        0.1376278740540541,
+        0.4903503312662858,
+        0.14556263909786604
+      ],
+      "size": [
+        0.10172692308735622,
+        0.08608910426301603,
+        0.07755744307443181
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2627.glb",
+      "triangles": 190,
+      "bytes": 5656,
+      "sha256": "0b5095d641a0ef8e2d6b58772c1bdd73756eb7325d1ecc4cd6e69c62ccd727f8",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "intestines-fj2628",
+      "name": "Middle part of jejunum",
+      "sourceName": "FJ2628",
+      "system": "viscera",
+      "center": [
+        0.172933455924558,
+        0.4783930475545956,
+        0.1275181490107385
+      ],
+      "size": [
+        0.10381922617665791,
+        0.10899421740158777,
+        0.08714919474341001
+      ],
+      "url": "/models/atlas/supplement/intestines-fj2628.glb",
+      "triangles": 236,
+      "bytes": 6904,
+      "sha256": "d49941964f1e481707fd12273f6abf2ac61d6aec19ab2c9899facc464b8e5a58",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "outer-body",
+      "name": "Skin",
+      "sourceName": "FJ2810",
+      "system": "surface",
+      "center": [
+        -0.0008229229933501281,
+        -0.01852845216373722,
+        -0.027352305638767643
+      ],
+      "size": [
+        1.8804158643418298,
+        4.847964583336891,
+        0.8233659541263458
+      ],
+      "url": "/models/atlas/supplement/outer-body.glb",
+      "triangles": 203382,
+      "bytes": 4900804,
+      "sha256": "4119a562d81c17b8e9e62bde31b9b62004a32c49f0509ed0c37c876a7bd55d5b",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "kidney-left",
+      "name": "Left kidney",
+      "sourceName": "FJ3145",
+      "system": "viscera",
+      "center": [
+        0.1747116919902204,
+        0.7028071596497503,
+        -0.08622103995039514
+      ],
+      "size": [
+        0.1622399516928269,
+        0.29870932794880334,
+        0.11445165491629525
+      ],
+      "url": "/models/atlas/supplement/kidney-left.glb",
+      "triangles": 2982,
+      "bytes": 72712,
+      "sha256": "630aa6536eb717e8dad4f4a07998ce98a2b8183e6cf752194c32f7a971982881",
+      "license": "CC-BY-SA-2.1-JP"
+    },
+    {
+      "id": "kidney-right",
+      "name": "Right kidney",
+      "sourceName": "FJ3147",
+      "system": "viscera",
+      "center": [
+        -0.16535060789270223,
+        0.6508137247283083,
+        -0.06256766624192457
+      ],
+      "size": [
+        0.1611254176223619,
+        0.29442955841876806,
+        0.13295092429274732
+      ],
+      "url": "/models/atlas/supplement/kidney-right.glb",
+      "triangles": 2310,
+      "bytes": 56636,
+      "sha256": "da7106c144893e7539e40df6fcc4e7911018650477cb62956a5e1a154f8922d8",
+      "license": "CC-BY-SA-2.1-JP"
+    }
+  ]
+}
